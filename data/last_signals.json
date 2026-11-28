@@ -1,55 +1,55 @@
 {
-  "generated_at": 1795889267.1786566,
+  "generated_at": 1795910044.1454682,
   "signals": [
-    {
-      "id": "leo-token",
-      "symbol": "LEO",
-      "name": "LEO Token",
-      "direction": "long",
-      "entry": 9.096417,
-      "tp": 9.120046,
-      "sl": 9.080664,
-      "generated_at": 1795889267.178542
-    },
-    {
-      "id": "ondo-us-dollar-yield",
-      "symbol": "USDY",
-      "name": "Ondo US Dollar Yield",
-      "direction": "long",
-      "entry": 1.154951,
-      "tp": 1.155952,
-      "sl": 1.154284,
-      "generated_at": 1795889267.178546
-    },
     {
       "id": "mantle",
       "symbol": "MNT",
       "name": "Mantle",
       "direction": "long",
-      "entry": 0.39352,
-      "tp": 0.398314,
-      "sl": 0.390324,
-      "generated_at": 1795889267.178551
-    },
-    {
-      "id": "binancecoin",
-      "symbol": "BNB",
-      "name": "BNB",
-      "direction": "long",
-      "entry": 552.460197,
-      "tp": 554.168656,
-      "sl": 551.321224,
-      "generated_at": 1795889267.178554
+      "entry": 0.390376,
+      "tp": 0.394519,
+      "sl": 0.387613,
+      "generated_at": 1795910044.145264
     },
     {
       "id": "monero",
       "symbol": "XMR",
       "name": "Monero",
       "direction": "long",
-      "entry": 418.845543,
-      "tp": 427.14586,
-      "sl": 413.311999,
-      "generated_at": 1795889267.1785567
+      "entry": 437.3413,
+      "tp": 446.8752,
+      "sl": 430.985367,
+      "generated_at": 1795910044.1452699
+    },
+    {
+      "id": "just",
+      "symbol": "JST",
+      "name": "JUST",
+      "direction": "long",
+      "entry": 0.148177,
+      "tp": 0.148524,
+      "sl": 0.147945,
+      "generated_at": 1795910044.145276
+    },
+    {
+      "id": "falcon-finance",
+      "symbol": "USDF",
+      "name": "Falcon USD",
+      "direction": "long",
+      "entry": 0.995881,
+      "tp": 0.995932,
+      "sl": 0.995846,
+      "generated_at": 1795910044.1452806
+    },
+    {
+      "id": "open-usd",
+      "symbol": "OUSD",
+      "name": "Open USD",
+      "direction": "long",
+      "entry": 0.999994,
+      "tp": 1.000487,
+      "sl": 0.999666,
+      "generated_at": 1795910044.145284
     }
   ]
 }
