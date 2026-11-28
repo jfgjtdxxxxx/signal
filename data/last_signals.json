@@ -1,55 +1,55 @@
 {
-  "generated_at": 1795853006.1866534,
+  "generated_at": 1795889267.1786566,
   "signals": [
     {
-      "id": "sky",
-      "symbol": "SKY",
-      "name": "Sky",
+      "id": "leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
       "direction": "long",
-      "entry": 0.050238,
-      "tp": 0.051552,
-      "sl": 0.049362,
-      "generated_at": 1795853006.1864483
+      "entry": 9.096417,
+      "tp": 9.120046,
+      "sl": 9.080664,
+      "generated_at": 1795889267.178542
     },
     {
-      "id": "canton-network",
-      "symbol": "CC",
-      "name": "Canton",
+      "id": "ondo-us-dollar-yield",
+      "symbol": "USDY",
+      "name": "Ondo US Dollar Yield",
       "direction": "long",
-      "entry": 0.075242,
-      "tp": 0.075751,
-      "sl": 0.074902,
-      "generated_at": 1795853006.1864548
+      "entry": 1.154951,
+      "tp": 1.155952,
+      "sl": 1.154284,
+      "generated_at": 1795889267.178546
     },
     {
-      "id": "bitway",
-      "symbol": "BTW",
-      "name": "Bitway",
+      "id": "mantle",
+      "symbol": "MNT",
+      "name": "Mantle",
       "direction": "long",
-      "entry": 1.348707,
-      "tp": 1.392496,
-      "sl": 1.319514,
-      "generated_at": 1795853006.1864612
+      "entry": 0.39352,
+      "tp": 0.398314,
+      "sl": 0.390324,
+      "generated_at": 1795889267.178551
     },
     {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
+      "id": "binancecoin",
+      "symbol": "BNB",
+      "name": "BNB",
       "direction": "long",
-      "entry": 26.327518,
-      "tp": 26.694749,
-      "sl": 26.082697,
-      "generated_at": 1795853006.1864657
+      "entry": 552.460197,
+      "tp": 554.168656,
+      "sl": 551.321224,
+      "generated_at": 1795889267.178554
     },
     {
-      "id": "open-usd",
-      "symbol": "OUSD",
-      "name": "Open USD",
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
       "direction": "long",
-      "entry": 0.999138,
-      "tp": 0.999896,
-      "sl": 0.998632,
-      "generated_at": 1795853006.1864693
+      "entry": 418.845543,
+      "tp": 427.14586,
+      "sl": 413.311999,
+      "generated_at": 1795889267.1785567
     }
   ]
 }
