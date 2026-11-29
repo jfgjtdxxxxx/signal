@@ -1,55 +1,55 @@
 {
-  "generated_at": 1795936726.1720395,
+  "generated_at": 1795975929.4301202,
   "signals": [
     {
-      "id": "midnight-3",
-      "symbol": "NIGHT",
-      "name": "Midnight",
+      "id": "falcon-finance",
+      "symbol": "USDF",
+      "name": "Falcon USD",
       "direction": "long",
-      "entry": 0.055594,
-      "tp": 0.056466,
-      "sl": 0.055013,
-      "generated_at": 1795936726.1716409
+      "entry": 0.996163,
+      "tp": 0.996247,
+      "sl": 0.996107,
+      "generated_at": 1795975929.4299254
     },
     {
-      "id": "leo-token",
-      "symbol": "LEO",
-      "name": "LEO Token",
+      "id": "lighter",
+      "symbol": "LIT",
+      "name": "Lighter",
       "direction": "long",
-      "entry": 9.155295,
-      "tp": 9.184263,
-      "sl": 9.135983,
-      "generated_at": 1795936726.1716487
+      "entry": 2.859375,
+      "tp": 2.913076,
+      "sl": 2.823575,
+      "generated_at": 1795975929.4299314
     },
     {
-      "id": "open-usd",
-      "symbol": "OUSD",
-      "name": "Open USD",
+      "id": "rain",
+      "symbol": "RAIN",
+      "name": "Rain",
       "direction": "long",
-      "entry": 1.00054,
-      "tp": 1.001181,
-      "sl": 1.000113,
-      "generated_at": 1795936726.1716578
+      "entry": 0.00312,
+      "tp": 0.003277,
+      "sl": 0.003015,
+      "generated_at": 1795975929.4299378
     },
     {
-      "id": "bitcoin",
-      "symbol": "BTC",
-      "name": "Bitcoin",
+      "id": "tether-gold",
+      "symbol": "XAUT",
+      "name": "Tether Gold",
       "direction": "long",
-      "entry": 59420.082942,
-      "tp": 59561.907433,
-      "sl": 59325.533282,
-      "generated_at": 1795936726.1716635
+      "entry": 3654.536542,
+      "tp": 3657.616151,
+      "sl": 3652.483468,
+      "generated_at": 1795975929.4299412
     },
     {
-      "id": "ethereum",
-      "symbol": "ETH",
-      "name": "Ethereum",
+      "id": "bitway",
+      "symbol": "BTW",
+      "name": "Bitway",
       "direction": "long",
-      "entry": 1648.728334,
-      "tp": 1652.966669,
-      "sl": 1645.902777,
-      "generated_at": 1795936726.1716683
+      "entry": 1.452957,
+      "tp": 1.491427,
+      "sl": 1.427309,
+      "generated_at": 1795975929.4299438
     }
   ]
 }
