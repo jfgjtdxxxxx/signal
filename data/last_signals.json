@@ -1,55 +1,55 @@
 {
-  "generated_at": 1795910044.1454682,
+  "generated_at": 1795936726.1720395,
   "signals": [
     {
-      "id": "mantle",
-      "symbol": "MNT",
-      "name": "Mantle",
+      "id": "midnight-3",
+      "symbol": "NIGHT",
+      "name": "Midnight",
       "direction": "long",
-      "entry": 0.390376,
-      "tp": 0.394519,
-      "sl": 0.387613,
-      "generated_at": 1795910044.145264
+      "entry": 0.055594,
+      "tp": 0.056466,
+      "sl": 0.055013,
+      "generated_at": 1795936726.1716409
     },
     {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
+      "id": "leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
       "direction": "long",
-      "entry": 437.3413,
-      "tp": 446.8752,
-      "sl": 430.985367,
-      "generated_at": 1795910044.1452699
-    },
-    {
-      "id": "just",
-      "symbol": "JST",
-      "name": "JUST",
-      "direction": "long",
-      "entry": 0.148177,
-      "tp": 0.148524,
-      "sl": 0.147945,
-      "generated_at": 1795910044.145276
-    },
-    {
-      "id": "falcon-finance",
-      "symbol": "USDF",
-      "name": "Falcon USD",
-      "direction": "long",
-      "entry": 0.995881,
-      "tp": 0.995932,
-      "sl": 0.995846,
-      "generated_at": 1795910044.1452806
+      "entry": 9.155295,
+      "tp": 9.184263,
+      "sl": 9.135983,
+      "generated_at": 1795936726.1716487
     },
     {
       "id": "open-usd",
       "symbol": "OUSD",
       "name": "Open USD",
       "direction": "long",
-      "entry": 0.999994,
-      "tp": 1.000487,
-      "sl": 0.999666,
-      "generated_at": 1795910044.145284
+      "entry": 1.00054,
+      "tp": 1.001181,
+      "sl": 1.000113,
+      "generated_at": 1795936726.1716578
+    },
+    {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "direction": "long",
+      "entry": 59420.082942,
+      "tp": 59561.907433,
+      "sl": 59325.533282,
+      "generated_at": 1795936726.1716635
+    },
+    {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "direction": "long",
+      "entry": 1648.728334,
+      "tp": 1652.966669,
+      "sl": 1645.902777,
+      "generated_at": 1795936726.1716683
     }
   ]
 }
