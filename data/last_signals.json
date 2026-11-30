@@ -1,55 +1,55 @@
 {
-  "generated_at": 1795997855.495992,
+  "generated_at": 1796025861.338693,
   "signals": [
+    {
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "direction": "long",
+      "entry": 66.628005,
+      "tp": 67.594458,
+      "sl": 65.983702,
+      "generated_at": 1796025861.3380587
+    },
+    {
+      "id": "just",
+      "symbol": "JST",
+      "name": "JUST",
+      "direction": "long",
+      "entry": 0.156896,
+      "tp": 0.158604,
+      "sl": 0.155758,
+      "generated_at": 1796025861.3380656
+    },
     {
       "id": "rain",
       "symbol": "RAIN",
       "name": "Rain",
       "direction": "long",
-      "entry": 0.002991,
-      "tp": 0.003247,
-      "sl": 0.00282,
-      "generated_at": 1795997855.4955661
+      "entry": 0.002897,
+      "tp": 0.003121,
+      "sl": 0.002747,
+      "generated_at": 1796025861.3380735
     },
     {
-      "id": "falcon-finance",
-      "symbol": "USDF",
-      "name": "Falcon USD",
+      "id": "pieverse",
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
       "direction": "long",
-      "entry": 0.996138,
-      "tp": 0.996229,
-      "sl": 0.996078,
-      "generated_at": 1795997855.4955728
+      "entry": 4.27105,
+      "tp": 4.368969,
+      "sl": 4.205771,
+      "generated_at": 1796025861.338078
     },
     {
-      "id": "pax-gold",
-      "symbol": "PAXG",
-      "name": "PAX Gold",
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
       "direction": "long",
-      "entry": 3673.013555,
-      "tp": 3679.851606,
-      "sl": 3668.454854,
-      "generated_at": 1795997855.4955797
-    },
-    {
-      "id": "jupiter-exchange-solana",
-      "symbol": "JUP",
-      "name": "Jupiter",
-      "direction": "long",
-      "entry": 0.249672,
-      "tp": 0.25354,
-      "sl": 0.247093,
-      "generated_at": 1795997855.4955838
-    },
-    {
-      "id": "lighter",
-      "symbol": "LIT",
-      "name": "Lighter",
-      "direction": "long",
-      "entry": 2.873314,
-      "tp": 2.932724,
-      "sl": 2.833707,
-      "generated_at": 1795997855.4955873
+      "entry": 1661.293344,
+      "tp": 1673.884313,
+      "sl": 1652.899365,
+      "generated_at": 1796025861.3380826
     }
   ]
 }
