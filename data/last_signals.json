@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796078416.3323512,
+  "generated_at": 1796140635.140145,
   "signals": [
     {
       "id": "sky",
       "symbol": "SKY",
       "name": "Sky",
       "direction": "long",
-      "entry": 0.050207,
-      "tp": 0.051075,
-      "sl": 0.049628,
-      "generated_at": 1796078416.3317854
+      "entry": 0.053252,
+      "tp": 0.054374,
+      "sl": 0.052503,
+      "generated_at": 1796140635.1397798
     },
     {
-      "id": "aave",
-      "symbol": "AAVE",
-      "name": "Aave",
+      "id": "gatechain-token",
+      "symbol": "GT",
+      "name": "Gate",
       "direction": "long",
-      "entry": 94.59362,
-      "tp": 95.514011,
-      "sl": 93.980027,
-      "generated_at": 1796078416.3317928
-    },
-    {
-      "id": "pump-fun",
-      "symbol": "PUMP",
-      "name": "Pump.fun",
-      "direction": "long",
-      "entry": 0.002717,
-      "tp": 0.002759,
-      "sl": 0.00269,
-      "generated_at": 1796078416.3318012
+      "entry": 7.356789,
+      "tp": 7.435365,
+      "sl": 7.304405,
+      "generated_at": 1796140635.1397862
     },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
       "direction": "long",
-      "entry": 66.749406,
-      "tp": 67.457468,
-      "sl": 66.277365,
-      "generated_at": 1796078416.331806
+      "entry": 69.553019,
+      "tp": 70.294714,
+      "sl": 69.058556,
+      "generated_at": 1796140635.1397922
     },
     {
-      "id": "near",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
+      "id": "the-open-network",
+      "symbol": "GRAM",
+      "name": "Gram (prev. Toncoin)",
       "direction": "long",
-      "entry": 3.065096,
-      "tp": 3.107398,
-      "sl": 3.036895,
-      "generated_at": 1796078416.3318095
+      "entry": 0.996198,
+      "tp": 1.004545,
+      "sl": 0.990634,
+      "generated_at": 1796140635.1397958
+    },
+    {
+      "id": "ethena",
+      "symbol": "ENA",
+      "name": "Ethena",
+      "direction": "long",
+      "entry": 0.108573,
+      "tp": 0.110367,
+      "sl": 0.107377,
+      "generated_at": 1796140635.1397986
     }
   ]
 }
