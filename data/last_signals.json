@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796321004.1172252,
+  "generated_at": 1796378229.771034,
   "signals": [
     {
-      "id": "near",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
+      "id": "bfusd",
+      "symbol": "BFUSD",
+      "name": "BFUSD",
       "direction": "long",
-      "entry": 3.400781,
-      "tp": 3.504193,
-      "sl": 3.331839,
-      "generated_at": 1796321004.1170068
+      "entry": 0.999482,
+      "tp": 0.999693,
+      "sl": 0.999341,
+      "generated_at": 1796378229.7707007
     },
     {
-      "id": "tether-gold",
-      "symbol": "XAUT",
-      "name": "Tether Gold",
+      "id": "bitget-token",
+      "symbol": "BGB",
+      "name": "Bitget Token",
       "direction": "long",
-      "entry": 3724.356016,
-      "tp": 3746.749486,
-      "sl": 3709.427035,
-      "generated_at": 1796321004.1170132
+      "entry": 1.410751,
+      "tp": 1.416701,
+      "sl": 1.406783,
+      "generated_at": 1796378229.7707083
     },
     {
-      "id": "pax-gold",
-      "symbol": "PAXG",
-      "name": "PAX Gold",
+      "id": "usdgo",
+      "symbol": "USDGO",
+      "name": "USDGO",
       "direction": "long",
-      "entry": 3726.603234,
-      "tp": 3750.495079,
-      "sl": 3710.675337,
-      "generated_at": 1796321004.1170204
+      "entry": 1.000197,
+      "tp": 1.000279,
+      "sl": 1.000143,
+      "generated_at": 1796378229.7707174
     },
     {
-      "id": "zcash",
-      "symbol": "ZEC",
-      "name": "Zcash",
+      "id": "pearl-2",
+      "symbol": "PEARL",
+      "name": "Pearl",
       "direction": "long",
-      "entry": 876.644851,
-      "tp": 905.737937,
-      "sl": 857.24946,
-      "generated_at": 1796321004.1170242
+      "entry": 1.521223,
+      "tp": 1.553335,
+      "sl": 1.499815,
+      "generated_at": 1796378229.7707224
     },
     {
-      "id": "sui",
-      "symbol": "SUI",
-      "name": "Sui",
+      "id": "algorand",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "direction": "long",
-      "entry": 0.642533,
-      "tp": 0.658109,
-      "sl": 0.632148,
-      "generated_at": 1796321004.1170275
+      "entry": 0.101743,
+      "tp": 0.104566,
+      "sl": 0.099861,
+      "generated_at": 1796378229.7707276
     }
   ]
 }
