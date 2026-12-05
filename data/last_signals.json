@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796418046.1296391,
+  "generated_at": 1796440420.1093085,
   "signals": [
+    {
+      "id": "algorand",
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "direction": "long",
+      "entry": 0.103026,
+      "tp": 0.108401,
+      "sl": 0.099442,
+      "generated_at": 1796440420.1089249
+    },
+    {
+      "id": "tether-gold",
+      "symbol": "XAUT",
+      "name": "Tether Gold",
+      "direction": "long",
+      "entry": 3753.485856,
+      "tp": 3773.908214,
+      "sl": 3739.870951,
+      "generated_at": 1796440420.1089323
+    },
     {
       "id": "bitway",
       "symbol": "BTW",
       "name": "Bitway",
       "direction": "long",
-      "entry": 3.099396,
-      "tp": 3.200315,
-      "sl": 3.032117,
-      "generated_at": 1796418046.1293192
+      "entry": 2.833067,
+      "tp": 2.945358,
+      "sl": 2.758206,
+      "generated_at": 1796440420.1089387
     },
     {
-      "id": "open-usd",
-      "symbol": "OUSD",
-      "name": "Open USD",
+      "id": "pax-gold",
+      "symbol": "PAXG",
+      "name": "PAX Gold",
       "direction": "long",
-      "entry": 0.999874,
-      "tp": 1.001058,
-      "sl": 0.999084,
-      "generated_at": 1796418046.1293266
+      "entry": 3757.613205,
+      "tp": 3779.655605,
+      "sl": 3742.918271,
+      "generated_at": 1796440420.1089425
     },
     {
-      "id": "morpho",
-      "symbol": "MORPHO",
-      "name": "Morpho",
+      "id": "ondo-us-dollar-yield",
+      "symbol": "USDY",
+      "name": "Ondo US Dollar Yield",
       "direction": "long",
-      "entry": 1.613152,
-      "tp": 1.63165,
-      "sl": 1.60082,
-      "generated_at": 1796418046.1293337
-    },
-    {
-      "id": "arbitrum",
-      "symbol": "ARB",
-      "name": "Arbitrum",
-      "direction": "long",
-      "entry": 0.12131,
-      "tp": 0.122898,
-      "sl": 0.120252,
-      "generated_at": 1796418046.1293383
-    },
-    {
-      "id": "pieverse",
-      "symbol": "PIEVERSE",
-      "name": "Pieverse",
-      "direction": "long",
-      "entry": 2.787749,
-      "tp": 2.86227,
-      "sl": 2.738069,
-      "generated_at": 1796418046.1293428
+      "entry": 1.155735,
+      "tp": 1.157675,
+      "sl": 1.154442,
+      "generated_at": 1796440420.108946
     }
   ]
 }
