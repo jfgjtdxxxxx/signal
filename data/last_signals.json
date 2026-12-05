@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796440420.1093085,
+  "generated_at": 1796472322.5504181,
   "signals": [
     {
-      "id": "algorand",
-      "symbol": "ALGO",
-      "name": "Algorand",
+      "id": "venice-token",
+      "symbol": "VVV",
+      "name": "Venice Token",
       "direction": "long",
-      "entry": 0.103026,
-      "tp": 0.108401,
-      "sl": 0.099442,
-      "generated_at": 1796440420.1089249
-    },
-    {
-      "id": "tether-gold",
-      "symbol": "XAUT",
-      "name": "Tether Gold",
-      "direction": "long",
-      "entry": 3753.485856,
-      "tp": 3773.908214,
-      "sl": 3739.870951,
-      "generated_at": 1796440420.1089323
+      "entry": 23.009022,
+      "tp": 23.544799,
+      "sl": 22.651838,
+      "generated_at": 1796472322.5500154
     },
     {
       "id": "bitway",
       "symbol": "BTW",
       "name": "Bitway",
       "direction": "long",
-      "entry": 2.833067,
-      "tp": 2.945358,
-      "sl": 2.758206,
-      "generated_at": 1796440420.1089387
+      "entry": 3.199918,
+      "tp": 3.32744,
+      "sl": 3.114903,
+      "generated_at": 1796472322.5500247
     },
     {
-      "id": "pax-gold",
-      "symbol": "PAXG",
-      "name": "PAX Gold",
+      "id": "algorand",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "direction": "long",
-      "entry": 3757.613205,
-      "tp": 3779.655605,
-      "sl": 3742.918271,
-      "generated_at": 1796440420.1089425
+      "entry": 0.103664,
+      "tp": 0.108419,
+      "sl": 0.100494,
+      "generated_at": 1796472322.5500338
     },
     {
-      "id": "ondo-us-dollar-yield",
-      "symbol": "USDY",
-      "name": "Ondo US Dollar Yield",
+      "id": "pieverse",
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
       "direction": "long",
-      "entry": 1.155735,
-      "tp": 1.157675,
-      "sl": 1.154442,
-      "generated_at": 1796440420.108946
+      "entry": 2.849274,
+      "tp": 2.908226,
+      "sl": 2.809973,
+      "generated_at": 1796472322.5500395
+    },
+    {
+      "id": "quant-network",
+      "symbol": "QNT",
+      "name": "Quant",
+      "direction": "long",
+      "entry": 111.634839,
+      "tp": 114.239779,
+      "sl": 109.898212,
+      "generated_at": 1796472322.550045
     }
   ]
 }
