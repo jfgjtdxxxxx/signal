@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796472322.5504181,
+  "generated_at": 1796503056.7593205,
   "signals": [
     {
       "id": "venice-token",
       "symbol": "VVV",
       "name": "Venice Token",
       "direction": "long",
-      "entry": 23.009022,
-      "tp": 23.544799,
-      "sl": 22.651838,
-      "generated_at": 1796472322.5500154
-    },
-    {
-      "id": "bitway",
-      "symbol": "BTW",
-      "name": "Bitway",
-      "direction": "long",
-      "entry": 3.199918,
-      "tp": 3.32744,
-      "sl": 3.114903,
-      "generated_at": 1796472322.5500247
+      "entry": 23.765038,
+      "tp": 24.528323,
+      "sl": 23.256182,
+      "generated_at": 1796503056.7589226
     },
     {
       "id": "algorand",
       "symbol": "ALGO",
       "name": "Algorand",
       "direction": "long",
-      "entry": 0.103664,
-      "tp": 0.108419,
-      "sl": 0.100494,
-      "generated_at": 1796472322.5500338
+      "entry": 0.129858,
+      "tp": 0.135494,
+      "sl": 0.126101,
+      "generated_at": 1796503056.75893
+    },
+    {
+      "id": "usdgo",
+      "symbol": "USDGO",
+      "name": "USDGO",
+      "direction": "long",
+      "entry": 1.000286,
+      "tp": 1.000404,
+      "sl": 1.000207,
+      "generated_at": 1796503056.758937
     },
     {
       "id": "pieverse",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
       "direction": "long",
-      "entry": 2.849274,
-      "tp": 2.908226,
-      "sl": 2.809973,
-      "generated_at": 1796472322.5500395
+      "entry": 2.913872,
+      "tp": 2.9849,
+      "sl": 2.866519,
+      "generated_at": 1796503056.7589414
     },
     {
-      "id": "quant-network",
-      "symbol": "QNT",
-      "name": "Quant",
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
       "direction": "long",
-      "entry": 111.634839,
-      "tp": 114.239779,
-      "sl": 109.898212,
-      "generated_at": 1796472322.550045
+      "entry": 59.696681,
+      "tp": 61.164673,
+      "sl": 58.71802,
+      "generated_at": 1796503056.7589452
     }
   ]
 }
