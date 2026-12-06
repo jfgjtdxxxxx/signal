@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796503056.7593205,
+  "generated_at": 1796524492.6299732,
   "signals": [
     {
       "id": "venice-token",
       "symbol": "VVV",
       "name": "Venice Token",
       "direction": "long",
-      "entry": 23.765038,
-      "tp": 24.528323,
-      "sl": 23.256182,
-      "generated_at": 1796503056.7589226
+      "entry": 23.706326,
+      "tp": 24.442586,
+      "sl": 23.215485,
+      "generated_at": 1796524492.6296012
     },
     {
       "id": "algorand",
       "symbol": "ALGO",
       "name": "Algorand",
       "direction": "long",
-      "entry": 0.129858,
-      "tp": 0.135494,
-      "sl": 0.126101,
-      "generated_at": 1796503056.75893
-    },
-    {
-      "id": "usdgo",
-      "symbol": "USDGO",
-      "name": "USDGO",
-      "direction": "long",
-      "entry": 1.000286,
-      "tp": 1.000404,
-      "sl": 1.000207,
-      "generated_at": 1796503056.758937
+      "entry": 0.122784,
+      "tp": 0.128968,
+      "sl": 0.118661,
+      "generated_at": 1796524492.6296108
     },
     {
       "id": "pieverse",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
       "direction": "long",
-      "entry": 2.913872,
-      "tp": 2.9849,
-      "sl": 2.866519,
-      "generated_at": 1796503056.7589414
+      "entry": 3.102109,
+      "tp": 3.175119,
+      "sl": 3.053436,
+      "generated_at": 1796524492.62962
     },
     {
-      "id": "hyperliquid",
-      "symbol": "HYPE",
-      "name": "Hyperliquid",
+      "id": "stellar",
+      "symbol": "XLM",
+      "name": "Stellar",
       "direction": "long",
-      "entry": 59.696681,
-      "tp": 61.164673,
-      "sl": 58.71802,
-      "generated_at": 1796503056.7589452
+      "entry": 0.114311,
+      "tp": 0.11685,
+      "sl": 0.112619,
+      "generated_at": 1796524492.6296258
+    },
+    {
+      "id": "the-open-network",
+      "symbol": "GRAM",
+      "name": "Gram (prev. Toncoin)",
+      "direction": "long",
+      "entry": 0.770143,
+      "tp": 0.787429,
+      "sl": 0.75862,
+      "generated_at": 1796524492.629631
     }
   ]
 }
