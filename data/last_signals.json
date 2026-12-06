@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796524492.6299732,
+  "generated_at": 1796558534.0161533,
   "signals": [
-    {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "direction": "long",
-      "entry": 23.706326,
-      "tp": 24.442586,
-      "sl": 23.215485,
-      "generated_at": 1796524492.6296012
-    },
-    {
-      "id": "algorand",
-      "symbol": "ALGO",
-      "name": "Algorand",
-      "direction": "long",
-      "entry": 0.122784,
-      "tp": 0.128968,
-      "sl": 0.118661,
-      "generated_at": 1796524492.6296108
-    },
-    {
-      "id": "pieverse",
-      "symbol": "PIEVERSE",
-      "name": "Pieverse",
-      "direction": "long",
-      "entry": 3.102109,
-      "tp": 3.175119,
-      "sl": 3.053436,
-      "generated_at": 1796524492.62962
-    },
     {
       "id": "stellar",
       "symbol": "XLM",
       "name": "Stellar",
       "direction": "long",
-      "entry": 0.114311,
-      "tp": 0.11685,
-      "sl": 0.112619,
-      "generated_at": 1796524492.6296258
+      "entry": 0.115794,
+      "tp": 0.117761,
+      "sl": 0.114482,
+      "generated_at": 1796558534.0158312
     },
     {
       "id": "the-open-network",
       "symbol": "GRAM",
       "name": "Gram (prev. Toncoin)",
       "direction": "long",
-      "entry": 0.770143,
-      "tp": 0.787429,
-      "sl": 0.75862,
-      "generated_at": 1796524492.629631
+      "entry": 0.796764,
+      "tp": 0.804565,
+      "sl": 0.791563,
+      "generated_at": 1796558534.0158389
+    },
+    {
+      "id": "sky",
+      "symbol": "SKY",
+      "name": "Sky",
+      "direction": "long",
+      "entry": 0.045603,
+      "tp": 0.045992,
+      "sl": 0.045344,
+      "generated_at": 1796558534.015847
+    },
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "direction": "long",
+      "entry": 59.993412,
+      "tp": 60.723097,
+      "sl": 59.506955,
+      "generated_at": 1796558534.015852
+    },
+    {
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "direction": "long",
+      "entry": 61.978856,
+      "tp": 63.015266,
+      "sl": 61.287916,
+      "generated_at": 1796558534.015856
     }
   ]
 }
