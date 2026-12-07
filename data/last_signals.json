@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796589428.8530967,
+  "generated_at": 1796611594.5995145,
   "signals": [
     {
-      "id": "solana",
-      "symbol": "SOL",
-      "name": "Solana",
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
       "direction": "long",
-      "entry": 62.049615,
-      "tp": 62.832283,
-      "sl": 61.527836,
-      "generated_at": 1796589428.8525612
+      "entry": 46979.329629,
+      "tp": 47545.967513,
+      "sl": 46601.571039,
+      "generated_at": 1796611594.5982504
+    },
+    {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "direction": "long",
+      "entry": 1457.418813,
+      "tp": 1475.202862,
+      "sl": 1445.56278,
+      "generated_at": 1796611594.5982583
     },
     {
       "id": "quant-network",
       "symbol": "QNT",
       "name": "Quant",
       "direction": "long",
-      "entry": 119.784769,
-      "tp": 121.545553,
-      "sl": 118.610912,
-      "generated_at": 1796589428.8525686
+      "entry": 120.814566,
+      "tp": 122.747347,
+      "sl": 119.526044,
+      "generated_at": 1796611594.5982907
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
       "direction": "long",
-      "entry": 0.778864,
-      "tp": 0.788314,
-      "sl": 0.772563,
-      "generated_at": 1796589428.8525774
+      "entry": 0.780667,
+      "tp": 0.791226,
+      "sl": 0.773628,
+      "generated_at": 1796611594.5983026
     },
     {
       "id": "dogecoin",
       "symbol": "DOGE",
       "name": "Dogecoin",
       "direction": "long",
-      "entry": 0.049133,
-      "tp": 0.049909,
-      "sl": 0.048615,
-      "generated_at": 1796589428.852582
-    },
-    {
-      "id": "whitebit",
-      "symbol": "WBT",
-      "name": "WhiteBIT Coin",
-      "direction": "long",
-      "entry": 48.64372,
-      "tp": 49.224153,
-      "sl": 48.256765,
-      "generated_at": 1796589428.852586
+      "entry": 0.049484,
+      "tp": 0.050073,
+      "sl": 0.049092,
+      "generated_at": 1796611594.598376
     }
   ]
 }
