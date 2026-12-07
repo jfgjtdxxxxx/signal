@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796611594.5995145,
+  "generated_at": 1796651153.6149566,
   "signals": [
     {
-      "id": "bitcoin",
-      "symbol": "BTC",
-      "name": "Bitcoin",
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
       "direction": "long",
-      "entry": 46979.329629,
-      "tp": 47545.967513,
-      "sl": 46601.571039,
-      "generated_at": 1796611594.5982504
+      "entry": 313.780435,
+      "tp": 317.915565,
+      "sl": 311.023682,
+      "generated_at": 1796651153.6147325
     },
     {
-      "id": "ethereum",
-      "symbol": "ETH",
-      "name": "Ethereum",
+      "id": "pieverse",
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
       "direction": "long",
-      "entry": 1457.418813,
-      "tp": 1475.202862,
-      "sl": 1445.56278,
-      "generated_at": 1796611594.5982583
+      "entry": 4.5207,
+      "tp": 4.676065,
+      "sl": 4.417123,
+      "generated_at": 1796651153.6147404
     },
     {
-      "id": "quant-network",
-      "symbol": "QNT",
-      "name": "Quant",
+      "id": "kaspa",
+      "symbol": "KAS",
+      "name": "Kaspa",
       "direction": "long",
-      "entry": 120.814566,
-      "tp": 122.747347,
-      "sl": 119.526044,
-      "generated_at": 1796611594.5982907
+      "entry": 0.02696,
+      "tp": 0.027472,
+      "sl": 0.026618,
+      "generated_at": 1796651153.6147485
     },
     {
       "id": "ripple",
       "symbol": "XRP",
       "name": "XRP",
       "direction": "long",
-      "entry": 0.780667,
-      "tp": 0.791226,
-      "sl": 0.773628,
-      "generated_at": 1796611594.5983026
+      "entry": 0.78856,
+      "tp": 0.797334,
+      "sl": 0.78271,
+      "generated_at": 1796651153.6147525
     },
     {
-      "id": "dogecoin",
-      "symbol": "DOGE",
-      "name": "Dogecoin",
+      "id": "leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
       "direction": "long",
-      "entry": 0.049484,
-      "tp": 0.050073,
-      "sl": 0.049092,
-      "generated_at": 1796611594.598376
+      "entry": 8.981465,
+      "tp": 9.002159,
+      "sl": 8.967668,
+      "generated_at": 1796651153.6147559
     }
   ]
 }
