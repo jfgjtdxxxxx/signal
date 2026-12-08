@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796704441.8103156,
+  "generated_at": 1796754176.1370203,
   "signals": [
     {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
+      "id": "aave",
+      "symbol": "AAVE",
+      "name": "Aave",
       "direction": "long",
-      "entry": 328.280223,
-      "tp": 333.758122,
-      "sl": 324.62829,
-      "generated_at": 1796704441.8099728
+      "entry": 91.29242,
+      "tp": 92.774183,
+      "sl": 90.304578,
+      "generated_at": 1796754176.1366243
     },
     {
-      "id": "morpho",
-      "symbol": "MORPHO",
-      "name": "Morpho",
+      "id": "ethena",
+      "symbol": "ENA",
+      "name": "Ethena",
       "direction": "long",
-      "entry": 1.317925,
-      "tp": 1.338692,
-      "sl": 1.30408,
-      "generated_at": 1796704441.8099804
+      "entry": 0.101863,
+      "tp": 0.104087,
+      "sl": 0.10038,
+      "generated_at": 1796754176.1366308
     },
     {
-      "id": "quant-network",
-      "symbol": "QNT",
-      "name": "Quant",
+      "id": "near",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
       "direction": "long",
-      "entry": 119.968918,
-      "tp": 121.324727,
-      "sl": 119.065045,
-      "generated_at": 1796704441.8099873
+      "entry": 2.984012,
+      "tp": 3.015217,
+      "sl": 2.963209,
+      "generated_at": 1796754176.1366372
     },
     {
-      "id": "litecoin",
-      "symbol": "LTC",
-      "name": "Litecoin",
+      "id": "okb",
+      "symbol": "OKB",
+      "name": "OKB",
       "direction": "long",
-      "entry": 35.517088,
-      "tp": 35.773823,
-      "sl": 35.345932,
-      "generated_at": 1796704441.8099906
+      "entry": 79.233879,
+      "tp": 79.833243,
+      "sl": 78.834303,
+      "generated_at": 1796754176.1366413
     },
     {
-      "id": "sui",
-      "symbol": "SUI",
-      "name": "Sui",
+      "id": "pepe",
+      "symbol": "PEPE",
+      "name": "Pepe",
       "direction": "long",
-      "entry": 0.593477,
-      "tp": 0.597699,
-      "sl": 0.590663,
-      "generated_at": 1796704441.8099942
+      "entry": 4e-06,
+      "tp": 4e-06,
+      "sl": 4e-06,
+      "generated_at": 1796754176.1366446
     }
   ]
 }
