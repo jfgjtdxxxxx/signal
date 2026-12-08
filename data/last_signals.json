@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796651153.6149566,
+  "generated_at": 1796704441.8103156,
   "signals": [
     {
       "id": "monero",
       "symbol": "XMR",
       "name": "Monero",
       "direction": "long",
-      "entry": 313.780435,
-      "tp": 317.915565,
-      "sl": 311.023682,
-      "generated_at": 1796651153.6147325
+      "entry": 328.280223,
+      "tp": 333.758122,
+      "sl": 324.62829,
+      "generated_at": 1796704441.8099728
     },
     {
-      "id": "pieverse",
-      "symbol": "PIEVERSE",
-      "name": "Pieverse",
+      "id": "morpho",
+      "symbol": "MORPHO",
+      "name": "Morpho",
       "direction": "long",
-      "entry": 4.5207,
-      "tp": 4.676065,
-      "sl": 4.417123,
-      "generated_at": 1796651153.6147404
+      "entry": 1.317925,
+      "tp": 1.338692,
+      "sl": 1.30408,
+      "generated_at": 1796704441.8099804
     },
     {
-      "id": "kaspa",
-      "symbol": "KAS",
-      "name": "Kaspa",
+      "id": "quant-network",
+      "symbol": "QNT",
+      "name": "Quant",
       "direction": "long",
-      "entry": 0.02696,
-      "tp": 0.027472,
-      "sl": 0.026618,
-      "generated_at": 1796651153.6147485
+      "entry": 119.968918,
+      "tp": 121.324727,
+      "sl": 119.065045,
+      "generated_at": 1796704441.8099873
     },
     {
-      "id": "ripple",
-      "symbol": "XRP",
-      "name": "XRP",
+      "id": "litecoin",
+      "symbol": "LTC",
+      "name": "Litecoin",
       "direction": "long",
-      "entry": 0.78856,
-      "tp": 0.797334,
-      "sl": 0.78271,
-      "generated_at": 1796651153.6147525
+      "entry": 35.517088,
+      "tp": 35.773823,
+      "sl": 35.345932,
+      "generated_at": 1796704441.8099906
     },
     {
-      "id": "leo-token",
-      "symbol": "LEO",
-      "name": "LEO Token",
+      "id": "sui",
+      "symbol": "SUI",
+      "name": "Sui",
       "direction": "long",
-      "entry": 8.981465,
-      "tp": 9.002159,
-      "sl": 8.967668,
-      "generated_at": 1796651153.6147559
+      "entry": 0.593477,
+      "tp": 0.597699,
+      "sl": 0.590663,
+      "generated_at": 1796704441.8099942
     }
   ]
 }
