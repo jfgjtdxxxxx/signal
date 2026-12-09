@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796754176.1370203,
+  "generated_at": 1796788862.2060714,
   "signals": [
-    {
-      "id": "aave",
-      "symbol": "AAVE",
-      "name": "Aave",
-      "direction": "long",
-      "entry": 91.29242,
-      "tp": 92.774183,
-      "sl": 90.304578,
-      "generated_at": 1796754176.1366243
-    },
     {
       "id": "ethena",
       "symbol": "ENA",
       "name": "Ethena",
       "direction": "long",
-      "entry": 0.101863,
-      "tp": 0.104087,
-      "sl": 0.10038,
-      "generated_at": 1796754176.1366308
-    },
-    {
-      "id": "near",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
-      "direction": "long",
-      "entry": 2.984012,
-      "tp": 3.015217,
-      "sl": 2.963209,
-      "generated_at": 1796754176.1366372
+      "entry": 0.106312,
+      "tp": 0.109935,
+      "sl": 0.103896,
+      "generated_at": 1796788862.2056415
     },
     {
       "id": "okb",
       "symbol": "OKB",
       "name": "OKB",
       "direction": "long",
-      "entry": 79.233879,
-      "tp": 79.833243,
-      "sl": 78.834303,
-      "generated_at": 1796754176.1366413
+      "entry": 80.223356,
+      "tp": 80.694603,
+      "sl": 79.909191,
+      "generated_at": 1796788862.2056487
     },
     {
-      "id": "pepe",
-      "symbol": "PEPE",
-      "name": "Pepe",
+      "id": "just",
+      "symbol": "JST",
+      "name": "JUST",
       "direction": "long",
-      "entry": 4e-06,
-      "tp": 4e-06,
-      "sl": 4e-06,
-      "generated_at": 1796754176.1366446
+      "entry": 0.146571,
+      "tp": 0.147289,
+      "sl": 0.146092,
+      "generated_at": 1796788862.2056768
+    },
+    {
+      "id": "htx-dao",
+      "symbol": "HTX",
+      "name": "HTX DAO",
+      "direction": "long",
+      "entry": 1e-06,
+      "tp": 1e-06,
+      "sl": 1e-06,
+      "generated_at": 1796788862.2056813
+    },
+    {
+      "id": "usdgo",
+      "symbol": "USDGO",
+      "name": "USDGO",
+      "direction": "long",
+      "entry": 1.000053,
+      "tp": 1.00011,
+      "sl": 1.000015,
+      "generated_at": 1796788862.2056866
     }
   ]
 }
