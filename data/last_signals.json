@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796895753.205007,
+  "generated_at": 1796968999.9419487,
   "signals": [
-    {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "direction": "long",
-      "entry": 25.129544,
-      "tp": 25.431636,
-      "sl": 24.92815,
-      "generated_at": 1796895753.2046561
-    },
     {
       "id": "pieverse",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
       "direction": "long",
-      "entry": 4.384163,
-      "tp": 4.444046,
-      "sl": 4.344241,
-      "generated_at": 1796895753.204663
+      "entry": 4.481901,
+      "tp": 4.527498,
+      "sl": 4.451502,
+      "generated_at": 1796968999.9414096
     },
     {
-      "id": "zcash",
-      "symbol": "ZEC",
-      "name": "Zcash",
+      "id": "algorand",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "direction": "long",
-      "entry": 783.46143,
-      "tp": 798.011625,
-      "sl": 773.761301,
-      "generated_at": 1796895753.2046702
+      "entry": 0.100282,
+      "tp": 0.102577,
+      "sl": 0.098753,
+      "generated_at": 1796968999.941417
     },
     {
-      "id": "ondo-us-dollar-yield",
-      "symbol": "USDY",
-      "name": "Ondo US Dollar Yield",
+      "id": "litecoin",
+      "symbol": "LTC",
+      "name": "Litecoin",
       "direction": "long",
-      "entry": 1.155954,
-      "tp": 1.156898,
-      "sl": 1.155324,
-      "generated_at": 1796895753.204674
+      "entry": 36.607402,
+      "tp": 36.939925,
+      "sl": 36.38572,
+      "generated_at": 1796968999.941425
     },
     {
-      "id": "bitway",
-      "symbol": "BTW",
-      "name": "Bitway",
+      "id": "pepe",
+      "symbol": "PEPE",
+      "name": "Pepe",
       "direction": "long",
-      "entry": 2.339968,
-      "tp": 2.407382,
-      "sl": 2.295026,
-      "generated_at": 1796895753.2046769
+      "entry": 4e-06,
+      "tp": 4e-06,
+      "sl": 4e-06,
+      "generated_at": 1796968999.941429
+    },
+    {
+      "id": "leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
+      "direction": "long",
+      "entry": 9.315536,
+      "tp": 9.340568,
+      "sl": 9.298849,
+      "generated_at": 1796968999.9414327
     }
   ]
 }
