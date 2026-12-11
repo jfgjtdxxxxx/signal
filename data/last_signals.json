@@ -1,55 +1,55 @@
 {
-  "generated_at": 1796968999.9419487,
+  "generated_at": 1797032035.7081416,
   "signals": [
     {
-      "id": "pieverse",
-      "symbol": "PIEVERSE",
-      "name": "Pieverse",
+      "id": "stellar",
+      "symbol": "XLM",
+      "name": "Stellar",
       "direction": "long",
-      "entry": 4.481901,
-      "tp": 4.527498,
-      "sl": 4.451502,
-      "generated_at": 1796968999.9414096
-    },
-    {
-      "id": "algorand",
-      "symbol": "ALGO",
-      "name": "Algorand",
-      "direction": "long",
-      "entry": 0.100282,
-      "tp": 0.102577,
-      "sl": 0.098753,
-      "generated_at": 1796968999.941417
+      "entry": 0.1232,
+      "tp": 0.125015,
+      "sl": 0.12199,
+      "generated_at": 1797032035.707723
     },
     {
       "id": "litecoin",
       "symbol": "LTC",
       "name": "Litecoin",
       "direction": "long",
-      "entry": 36.607402,
-      "tp": 36.939925,
-      "sl": 36.38572,
-      "generated_at": 1796968999.941425
+      "entry": 38.711451,
+      "tp": 39.533902,
+      "sl": 38.163151,
+      "generated_at": 1797032035.7077303
     },
     {
-      "id": "pepe",
-      "symbol": "PEPE",
-      "name": "Pepe",
+      "id": "the-open-network",
+      "symbol": "GRAM",
+      "name": "Gram (prev. Toncoin)",
       "direction": "long",
-      "entry": 4e-06,
-      "tp": 4e-06,
-      "sl": 4e-06,
-      "generated_at": 1796968999.941429
+      "entry": 0.780783,
+      "tp": 0.786936,
+      "sl": 0.776682,
+      "generated_at": 1797032035.7077365
     },
     {
-      "id": "leo-token",
-      "symbol": "LEO",
-      "name": "LEO Token",
+      "id": "pearl-2",
+      "symbol": "PEARL",
+      "name": "Pearl",
       "direction": "long",
-      "entry": 9.315536,
-      "tp": 9.340568,
-      "sl": 9.298849,
-      "generated_at": 1796968999.9414327
+      "entry": 1.66655,
+      "tp": 1.697266,
+      "sl": 1.646072,
+      "generated_at": 1797032035.7077408
+    },
+    {
+      "id": "ondo-us-dollar-yield",
+      "symbol": "USDY",
+      "name": "Ondo US Dollar Yield",
+      "direction": "long",
+      "entry": 1.15582,
+      "tp": 1.157462,
+      "sl": 1.154724,
+      "generated_at": 1797032035.7077446
     }
   ]
 }
