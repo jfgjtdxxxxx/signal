@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797032035.7081416,
+  "generated_at": 1797087078.8938344,
   "signals": [
     {
-      "id": "stellar",
-      "symbol": "XLM",
-      "name": "Stellar",
+      "id": "bitway",
+      "symbol": "BTW",
+      "name": "Bitway",
       "direction": "long",
-      "entry": 0.1232,
-      "tp": 0.125015,
-      "sl": 0.12199,
-      "generated_at": 1797032035.707723
+      "entry": 4.459003,
+      "tp": 4.736253,
+      "sl": 4.27417,
+      "generated_at": 1797087078.8934932
     },
     {
       "id": "litecoin",
       "symbol": "LTC",
       "name": "Litecoin",
       "direction": "long",
-      "entry": 38.711451,
-      "tp": 39.533902,
-      "sl": 38.163151,
-      "generated_at": 1797032035.7077303
+      "entry": 39.505518,
+      "tp": 39.806182,
+      "sl": 39.305075,
+      "generated_at": 1797087078.8935018
     },
     {
-      "id": "the-open-network",
-      "symbol": "GRAM",
-      "name": "Gram (prev. Toncoin)",
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
       "direction": "long",
-      "entry": 0.780783,
-      "tp": 0.786936,
-      "sl": 0.776682,
-      "generated_at": 1797032035.7077365
+      "entry": 48086.30209,
+      "tp": 48247.955057,
+      "sl": 47978.533446,
+      "generated_at": 1797087078.8935103
     },
     {
-      "id": "pearl-2",
-      "symbol": "PEARL",
-      "name": "Pearl",
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
       "direction": "long",
-      "entry": 1.66655,
-      "tp": 1.697266,
-      "sl": 1.646072,
-      "generated_at": 1797032035.7077408
+      "entry": 1473.777726,
+      "tp": 1477.497408,
+      "sl": 1471.297938,
+      "generated_at": 1797087078.8935156
     },
     {
-      "id": "ondo-us-dollar-yield",
-      "symbol": "USDY",
-      "name": "Ondo US Dollar Yield",
+      "id": "binancecoin",
+      "symbol": "BNB",
+      "name": "BNB",
       "direction": "long",
-      "entry": 1.15582,
-      "tp": 1.157462,
-      "sl": 1.154724,
-      "generated_at": 1797032035.7077446
+      "entry": 452.608659,
+      "tp": 453.571774,
+      "sl": 451.966582,
+      "generated_at": 1797087078.8935204
     }
   ]
 }
