@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797087078.8938344,
+  "generated_at": 1797142603.7845945,
   "signals": [
     {
-      "id": "bitway",
-      "symbol": "BTW",
-      "name": "Bitway",
+      "id": "quant-network",
+      "symbol": "QNT",
+      "name": "Quant",
       "direction": "long",
-      "entry": 4.459003,
-      "tp": 4.736253,
-      "sl": 4.27417,
-      "generated_at": 1797087078.8934932
+      "entry": 119.792135,
+      "tp": 122.514416,
+      "sl": 117.977281,
+      "generated_at": 1797142603.7840366
     },
     {
-      "id": "litecoin",
-      "symbol": "LTC",
-      "name": "Litecoin",
+      "id": "aave",
+      "symbol": "AAVE",
+      "name": "Aave",
       "direction": "long",
-      "entry": 39.505518,
-      "tp": 39.806182,
-      "sl": 39.305075,
-      "generated_at": 1797087078.8935018
+      "entry": 93.32338,
+      "tp": 94.651541,
+      "sl": 92.43794,
+      "generated_at": 1797142603.7840436
+    },
+    {
+      "id": "sky",
+      "symbol": "SKY",
+      "name": "Sky",
+      "direction": "long",
+      "entry": 0.043101,
+      "tp": 0.043619,
+      "sl": 0.042755,
+      "generated_at": 1797142603.7840517
     },
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "direction": "long",
-      "entry": 48086.30209,
-      "tp": 48247.955057,
-      "sl": 47978.533446,
-      "generated_at": 1797087078.8935103
+      "entry": 48449.493308,
+      "tp": 48669.098525,
+      "sl": 48303.089831,
+      "generated_at": 1797142603.7840564
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "direction": "long",
-      "entry": 1473.777726,
-      "tp": 1477.497408,
-      "sl": 1471.297938,
-      "generated_at": 1797087078.8935156
-    },
-    {
-      "id": "binancecoin",
-      "symbol": "BNB",
-      "name": "BNB",
-      "direction": "long",
-      "entry": 452.608659,
-      "tp": 453.571774,
-      "sl": 451.966582,
-      "generated_at": 1797087078.8935204
+      "entry": 1487.859777,
+      "tp": 1494.918094,
+      "sl": 1483.154233,
+      "generated_at": 1797142603.7840607
     }
   ]
 }
