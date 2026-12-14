@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797197783.2582622,
+  "generated_at": 1797256692.792061,
   "signals": [
     {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
+      "id": "crypto-com-chain",
+      "symbol": "CRO",
+      "name": "Cronos",
       "direction": "long",
-      "entry": 23.545476,
-      "tp": 23.729821,
-      "sl": 23.42258,
-      "generated_at": 1797197783.2578814
+      "entry": 0.034997,
+      "tp": 0.035931,
+      "sl": 0.034375,
+      "generated_at": 1797256692.791707
     },
     {
-      "id": "solana",
-      "symbol": "SOL",
-      "name": "Solana",
+      "id": "ondo-us-dollar-yield",
+      "symbol": "USDY",
+      "name": "Ondo US Dollar Yield",
       "direction": "long",
-      "entry": 57.951,
-      "tp": 58.228779,
-      "sl": 57.765814,
-      "generated_at": 1797197783.2578888
+      "entry": 1.156296,
+      "tp": 1.157104,
+      "sl": 1.155757,
+      "generated_at": 1797256692.7917154
     },
     {
-      "id": "ripple",
-      "symbol": "XRP",
-      "name": "XRP",
+      "id": "morpho",
+      "symbol": "MORPHO",
+      "name": "Morpho",
       "direction": "long",
-      "entry": 0.79151,
-      "tp": 0.794672,
-      "sl": 0.789402,
-      "generated_at": 1797197783.2578952
+      "entry": 1.369433,
+      "tp": 1.38081,
+      "sl": 1.361849,
+      "generated_at": 1797256692.791724
     },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
       "direction": "long",
-      "entry": 61.738615,
-      "tp": 62.158665,
-      "sl": 61.458581,
-      "generated_at": 1797197783.2578988
+      "entry": 62.396775,
+      "tp": 62.852171,
+      "sl": 62.093178,
+      "generated_at": 1797256692.7917297
     },
     {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
+      "id": "canton-network",
+      "symbol": "CC",
+      "name": "Canton",
       "direction": "long",
-      "entry": 350.070349,
-      "tp": 353.893743,
-      "sl": 347.52142,
-      "generated_at": 1797197783.2579024
+      "entry": 0.071675,
+      "tp": 0.07233,
+      "sl": 0.071238,
+      "generated_at": 1797256692.7917342
     }
   ]
 }
