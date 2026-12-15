@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797256692.792061,
+  "generated_at": 1797337162.3990545,
   "signals": [
     {
-      "id": "crypto-com-chain",
-      "symbol": "CRO",
-      "name": "Cronos",
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
       "direction": "long",
-      "entry": 0.034997,
-      "tp": 0.035931,
-      "sl": 0.034375,
-      "generated_at": 1797256692.791707
+      "entry": 353.382053,
+      "tp": 359.020567,
+      "sl": 349.623044,
+      "generated_at": 1797337162.398665
     },
     {
-      "id": "ondo-us-dollar-yield",
-      "symbol": "USDY",
-      "name": "Ondo US Dollar Yield",
+      "id": "memecore",
+      "symbol": "M",
+      "name": "MemeCore",
       "direction": "long",
-      "entry": 1.156296,
-      "tp": 1.157104,
-      "sl": 1.155757,
-      "generated_at": 1797256692.7917154
+      "entry": 0.600358,
+      "tp": 0.606377,
+      "sl": 0.596346,
+      "generated_at": 1797337162.3986719
     },
     {
-      "id": "morpho",
-      "symbol": "MORPHO",
-      "name": "Morpho",
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
       "direction": "long",
-      "entry": 1.369433,
-      "tp": 1.38081,
-      "sl": 1.361849,
-      "generated_at": 1797256692.791724
+      "entry": 55.65079,
+      "tp": 56.142682,
+      "sl": 55.322861,
+      "generated_at": 1797337162.3986778
     },
     {
-      "id": "hyperliquid",
-      "symbol": "HYPE",
-      "name": "Hyperliquid",
+      "id": "quant-network",
+      "symbol": "QNT",
+      "name": "Quant",
       "direction": "long",
-      "entry": 62.396775,
-      "tp": 62.852171,
-      "sl": 62.093178,
-      "generated_at": 1797256692.7917297
+      "entry": 115.095383,
+      "tp": 116.757753,
+      "sl": 113.987137,
+      "generated_at": 1797337162.3986814
     },
     {
-      "id": "canton-network",
-      "symbol": "CC",
-      "name": "Canton",
-      "direction": "long",
-      "entry": 0.071675,
-      "tp": 0.07233,
-      "sl": 0.071238,
-      "generated_at": 1797256692.7917342
+      "id": "pi-network",
+      "symbol": "PI",
+      "name": "Pi Network",
+      "direction": "short",
+      "entry": 0.053666,
+      "tp": 0.052808,
+      "sl": 0.054238,
+      "generated_at": 1797337162.3986852
     }
   ]
 }
