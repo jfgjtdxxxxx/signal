@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797337162.3990545,
+  "generated_at": 1797401631.6780431,
   "signals": [
+    {
+      "id": "aster-2",
+      "symbol": "ASTER",
+      "name": "Aster",
+      "direction": "long",
+      "entry": 0.395024,
+      "tp": 0.398862,
+      "sl": 0.392465,
+      "generated_at": 1797401631.6776948
+    },
+    {
+      "id": "pearl-2",
+      "symbol": "PEARL",
+      "name": "Pearl",
+      "direction": "long",
+      "entry": 1.630085,
+      "tp": 1.650928,
+      "sl": 1.616189,
+      "generated_at": 1797401631.6777039
+    },
+    {
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "direction": "long",
+      "entry": 63.194915,
+      "tp": 64.069502,
+      "sl": 62.611857,
+      "generated_at": 1797401631.6777134
+    },
     {
       "id": "monero",
       "symbol": "XMR",
       "name": "Monero",
       "direction": "long",
-      "entry": 353.382053,
-      "tp": 359.020567,
-      "sl": 349.623044,
-      "generated_at": 1797337162.398665
+      "entry": 359.27681,
+      "tp": 363.154398,
+      "sl": 356.691751,
+      "generated_at": 1797401631.677719
     },
     {
-      "id": "memecore",
-      "symbol": "M",
-      "name": "MemeCore",
+      "id": "litecoin",
+      "symbol": "LTC",
+      "name": "Litecoin",
       "direction": "long",
-      "entry": 0.600358,
-      "tp": 0.606377,
-      "sl": 0.596346,
-      "generated_at": 1797337162.3986719
-    },
-    {
-      "id": "solana",
-      "symbol": "SOL",
-      "name": "Solana",
-      "direction": "long",
-      "entry": 55.65079,
-      "tp": 56.142682,
-      "sl": 55.322861,
-      "generated_at": 1797337162.3986778
-    },
-    {
-      "id": "quant-network",
-      "symbol": "QNT",
-      "name": "Quant",
-      "direction": "long",
-      "entry": 115.095383,
-      "tp": 116.757753,
-      "sl": 113.987137,
-      "generated_at": 1797337162.3986814
-    },
-    {
-      "id": "pi-network",
-      "symbol": "PI",
-      "name": "Pi Network",
-      "direction": "short",
-      "entry": 0.053666,
-      "tp": 0.052808,
-      "sl": 0.054238,
-      "generated_at": 1797337162.3986852
+      "entry": 42.473243,
+      "tp": 43.008042,
+      "sl": 42.11671,
+      "generated_at": 1797401631.6777241
     }
   ]
 }
