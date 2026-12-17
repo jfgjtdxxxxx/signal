@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797466595.554608,
+  "generated_at": 1797486669.7468967,
   "signals": [
     {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
+      "id": "zcash",
+      "symbol": "ZEC",
+      "name": "Zcash",
       "direction": "long",
-      "entry": 24.740529,
-      "tp": 25.351487,
-      "sl": 24.333223,
-      "generated_at": 1797466595.5542474
-    },
-    {
-      "id": "arbitrum",
-      "symbol": "ARB",
-      "name": "Arbitrum",
-      "direction": "long",
-      "entry": 0.100687,
-      "tp": 0.102179,
-      "sl": 0.099692,
-      "generated_at": 1797466595.5542562
-    },
-    {
-      "id": "lighter",
-      "symbol": "LIT",
-      "name": "Lighter",
-      "direction": "long",
-      "entry": 2.32356,
-      "tp": 2.368553,
-      "sl": 2.293565,
-      "generated_at": 1797466595.5542648
+      "entry": 657.11803,
+      "tp": 665.219216,
+      "sl": 651.71724,
+      "generated_at": 1797486669.7464967
     },
     {
       "id": "aster-2",
       "symbol": "ASTER",
       "name": "Aster",
       "direction": "long",
-      "entry": 0.390951,
-      "tp": 0.393711,
-      "sl": 0.389112,
-      "generated_at": 1797466595.5542705
+      "entry": 0.392145,
+      "tp": 0.394424,
+      "sl": 0.390626,
+      "generated_at": 1797486669.7465055
     },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
       "direction": "long",
-      "entry": 63.72018,
-      "tp": 64.551823,
-      "sl": 63.165752,
-      "generated_at": 1797466595.5542753
+      "entry": 65.592549,
+      "tp": 66.458029,
+      "sl": 65.015562,
+      "generated_at": 1797486669.7465131
+    },
+    {
+      "id": "the-open-network",
+      "symbol": "GRAM",
+      "name": "Gram (prev. Toncoin)",
+      "direction": "long",
+      "entry": 0.748687,
+      "tp": 0.757016,
+      "sl": 0.743134,
+      "generated_at": 1797486669.7465181
+    },
+    {
+      "id": "bittensor",
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "direction": "long",
+      "entry": 156.132023,
+      "tp": 158.152503,
+      "sl": 154.785037,
+      "generated_at": 1797486669.746522
     }
   ]
 }
