@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797512889.979168,
+  "generated_at": 1797537667.8278909,
   "signals": [
+    {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "direction": "long",
+      "entry": 45925.570941,
+      "tp": 46299.649314,
+      "sl": 45676.185359,
+      "generated_at": 1797537667.8271701
+    },
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "direction": "long",
+      "entry": 57.698225,
+      "tp": 58.230567,
+      "sl": 57.34333,
+      "generated_at": 1797537667.8271768
+    },
     {
       "id": "aave",
       "symbol": "AAVE",
       "name": "Aave",
       "direction": "long",
-      "entry": 91.728144,
-      "tp": 93.029751,
-      "sl": 90.860406,
-      "generated_at": 1797512889.978976
+      "entry": 93.942819,
+      "tp": 94.972281,
+      "sl": 93.256511,
+      "generated_at": 1797537667.827185
     },
     {
-      "id": "uniswap",
-      "symbol": "UNI",
-      "name": "Uniswap",
+      "id": "whitebit",
+      "symbol": "WBT",
+      "name": "WhiteBIT Coin",
       "direction": "long",
-      "entry": 3.995465,
-      "tp": 4.022207,
-      "sl": 3.977636,
-      "generated_at": 1797512889.9789815
+      "entry": 47.924638,
+      "tp": 48.309318,
+      "sl": 47.668185,
+      "generated_at": 1797537667.8271892
     },
     {
-      "id": "the-open-network",
-      "symbol": "GRAM",
-      "name": "Gram (prev. Toncoin)",
+      "id": "cardano",
+      "symbol": "ADA",
+      "name": "Cardano",
       "direction": "long",
-      "entry": 0.766794,
-      "tp": 0.774988,
-      "sl": 0.761331,
-      "generated_at": 1797512889.9789886
-    },
-    {
-      "id": "pepe",
-      "symbol": "PEPE",
-      "name": "Pepe",
-      "direction": "long",
-      "entry": 4e-06,
-      "tp": 4e-06,
-      "sl": 4e-06,
-      "generated_at": 1797512889.978992
-    },
-    {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "direction": "long",
-      "entry": 26.171019,
-      "tp": 26.479631,
-      "sl": 25.965278,
-      "generated_at": 1797512889.9789948
+      "entry": 0.129958,
+      "tp": 0.131387,
+      "sl": 0.129005,
+      "generated_at": 1797537667.8271933
     }
   ]
 }
