@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797537667.8278909,
+  "generated_at": 1797554595.2357934,
   "signals": [
     {
-      "id": "bitcoin",
-      "symbol": "BTC",
-      "name": "Bitcoin",
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
       "direction": "long",
-      "entry": 45925.570941,
-      "tp": 46299.649314,
-      "sl": 45676.185359,
-      "generated_at": 1797537667.8271701
+      "entry": 363.932144,
+      "tp": 368.918301,
+      "sl": 360.608039,
+      "generated_at": 1797554595.235349
     },
     {
-      "id": "solana",
-      "symbol": "SOL",
-      "name": "Solana",
+      "id": "stellar",
+      "symbol": "XLM",
+      "name": "Stellar",
       "direction": "long",
-      "entry": 57.698225,
-      "tp": 58.230567,
-      "sl": 57.34333,
-      "generated_at": 1797537667.8271768
+      "entry": 0.120382,
+      "tp": 0.122172,
+      "sl": 0.11919,
+      "generated_at": 1797554595.2353563
     },
     {
-      "id": "aave",
-      "symbol": "AAVE",
-      "name": "Aave",
+      "id": "hedera-hashgraph",
+      "symbol": "HBAR",
+      "name": "Hedera",
       "direction": "long",
-      "entry": 93.942819,
-      "tp": 94.972281,
-      "sl": 93.256511,
-      "generated_at": 1797537667.827185
+      "entry": 0.047743,
+      "tp": 0.048357,
+      "sl": 0.047333,
+      "generated_at": 1797554595.2353628
     },
     {
-      "id": "whitebit",
-      "symbol": "WBT",
-      "name": "WhiteBIT Coin",
+      "id": "crypto-com-chain",
+      "symbol": "CRO",
+      "name": "Cronos",
       "direction": "long",
-      "entry": 47.924638,
-      "tp": 48.309318,
-      "sl": 47.668185,
-      "generated_at": 1797537667.8271892
+      "entry": 0.035205,
+      "tp": 0.035923,
+      "sl": 0.034726,
+      "generated_at": 1797554595.235366
     },
     {
-      "id": "cardano",
-      "symbol": "ADA",
-      "name": "Cardano",
+      "id": "sky",
+      "symbol": "SKY",
+      "name": "Sky",
       "direction": "long",
-      "entry": 0.129958,
-      "tp": 0.131387,
-      "sl": 0.129005,
-      "generated_at": 1797537667.8271933
+      "entry": 0.04759,
+      "tp": 0.048497,
+      "sl": 0.046986,
+      "generated_at": 1797554595.2353692
     }
   ]
 }
