@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797554595.2357934,
+  "generated_at": 1797587052.0307624,
   "signals": [
     {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
+      "id": "algorand",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "direction": "long",
-      "entry": 363.932144,
-      "tp": 368.918301,
-      "sl": 360.608039,
-      "generated_at": 1797554595.235349
+      "entry": 0.104644,
+      "tp": 0.105674,
+      "sl": 0.103958,
+      "generated_at": 1797587052.0303464
     },
     {
-      "id": "stellar",
-      "symbol": "XLM",
-      "name": "Stellar",
+      "id": "memecore",
+      "symbol": "M",
+      "name": "MemeCore",
       "direction": "long",
-      "entry": 0.120382,
-      "tp": 0.122172,
-      "sl": 0.11919,
-      "generated_at": 1797554595.2353563
+      "entry": 0.554747,
+      "tp": 0.561441,
+      "sl": 0.550284,
+      "generated_at": 1797587052.0303535
     },
     {
-      "id": "hedera-hashgraph",
-      "symbol": "HBAR",
-      "name": "Hedera",
+      "id": "leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
       "direction": "long",
-      "entry": 0.047743,
-      "tp": 0.048357,
-      "sl": 0.047333,
-      "generated_at": 1797554595.2353628
+      "entry": 8.974651,
+      "tp": 8.988124,
+      "sl": 8.965668,
+      "generated_at": 1797587052.0303605
     },
     {
-      "id": "crypto-com-chain",
-      "symbol": "CRO",
-      "name": "Cronos",
+      "id": "bitway",
+      "symbol": "BTW",
+      "name": "Bitway",
       "direction": "long",
-      "entry": 0.035205,
-      "tp": 0.035923,
-      "sl": 0.034726,
-      "generated_at": 1797554595.235366
+      "entry": 3.556822,
+      "tp": 3.616271,
+      "sl": 3.517189,
+      "generated_at": 1797587052.0303645
     },
     {
-      "id": "sky",
-      "symbol": "SKY",
-      "name": "Sky",
+      "id": "falcon-finance",
+      "symbol": "USDF",
+      "name": "Falcon USD",
       "direction": "long",
-      "entry": 0.04759,
-      "tp": 0.048497,
-      "sl": 0.046986,
-      "generated_at": 1797554595.2353692
+      "entry": 0.99537,
+      "tp": 0.995504,
+      "sl": 0.995281,
+      "generated_at": 1797587052.0303683
     }
   ]
 }
