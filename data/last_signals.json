@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797587052.0307624,
+  "generated_at": 1797616730.4312735,
   "signals": [
     {
-      "id": "algorand",
-      "symbol": "ALGO",
-      "name": "Algorand",
+      "id": "venice-token",
+      "symbol": "VVV",
+      "name": "Venice Token",
       "direction": "long",
-      "entry": 0.104644,
-      "tp": 0.105674,
-      "sl": 0.103958,
-      "generated_at": 1797587052.0303464
+      "entry": 27.564928,
+      "tp": 27.950492,
+      "sl": 27.307886,
+      "generated_at": 1797616730.4307277
     },
     {
-      "id": "memecore",
-      "symbol": "M",
-      "name": "MemeCore",
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
       "direction": "long",
-      "entry": 0.554747,
-      "tp": 0.561441,
-      "sl": 0.550284,
-      "generated_at": 1797587052.0303535
+      "entry": 1492.725191,
+      "tp": 1506.366766,
+      "sl": 1483.630808,
+      "generated_at": 1797616730.4307346
     },
     {
-      "id": "leo-token",
-      "symbol": "LEO",
-      "name": "LEO Token",
+      "id": "uniswap",
+      "symbol": "UNI",
+      "name": "Uniswap",
       "direction": "long",
-      "entry": 8.974651,
-      "tp": 8.988124,
-      "sl": 8.965668,
-      "generated_at": 1797587052.0303605
+      "entry": 4.135602,
+      "tp": 4.169776,
+      "sl": 4.112819,
+      "generated_at": 1797616730.4307415
     },
     {
-      "id": "bitway",
-      "symbol": "BTW",
-      "name": "Bitway",
+      "id": "quant-network",
+      "symbol": "QNT",
+      "name": "Quant",
       "direction": "long",
-      "entry": 3.556822,
-      "tp": 3.616271,
-      "sl": 3.517189,
-      "generated_at": 1797587052.0303645
+      "entry": 120.230676,
+      "tp": 121.44602,
+      "sl": 119.420447,
+      "generated_at": 1797616730.4307458
     },
     {
-      "id": "falcon-finance",
-      "symbol": "USDF",
-      "name": "Falcon USD",
+      "id": "aave",
+      "symbol": "AAVE",
+      "name": "Aave",
       "direction": "long",
-      "entry": 0.99537,
-      "tp": 0.995504,
-      "sl": 0.995281,
-      "generated_at": 1797587052.0303683
+      "entry": 95.661074,
+      "tp": 96.55646,
+      "sl": 95.06415,
+      "generated_at": 1797616730.43075
     }
   ]
 }
