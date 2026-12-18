@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797616730.4312735,
+  "generated_at": 1797633061.2657082,
   "signals": [
-    {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "direction": "long",
-      "entry": 27.564928,
-      "tp": 27.950492,
-      "sl": 27.307886,
-      "generated_at": 1797616730.4307277
-    },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "direction": "long",
-      "entry": 1492.725191,
-      "tp": 1506.366766,
-      "sl": 1483.630808,
-      "generated_at": 1797616730.4307346
+      "entry": 1501.537593,
+      "tp": 1515.069543,
+      "sl": 1492.516293,
+      "generated_at": 1797633061.2654977
     },
     {
-      "id": "uniswap",
-      "symbol": "UNI",
-      "name": "Uniswap",
+      "id": "bittensor",
+      "symbol": "TAO",
+      "name": "Bittensor",
       "direction": "long",
-      "entry": 4.135602,
-      "tp": 4.169776,
-      "sl": 4.112819,
-      "generated_at": 1797616730.4307415
+      "entry": 164.63887,
+      "tp": 166.584217,
+      "sl": 163.341973,
+      "generated_at": 1797633061.2655036
     },
     {
       "id": "quant-network",
       "symbol": "QNT",
       "name": "Quant",
       "direction": "long",
-      "entry": 120.230676,
-      "tp": 121.44602,
-      "sl": 119.420447,
-      "generated_at": 1797616730.4307458
+      "entry": 122.57097,
+      "tp": 123.880019,
+      "sl": 121.698271,
+      "generated_at": 1797633061.2655103
     },
     {
       "id": "aave",
       "symbol": "AAVE",
       "name": "Aave",
       "direction": "long",
-      "entry": 95.661074,
-      "tp": 96.55646,
-      "sl": 95.06415,
-      "generated_at": 1797616730.43075
+      "entry": 96.461325,
+      "tp": 97.430203,
+      "sl": 95.815407,
+      "generated_at": 1797633061.2655146
+    },
+    {
+      "id": "ripple",
+      "symbol": "XRP",
+      "name": "XRP",
+      "direction": "long",
+      "entry": 0.768049,
+      "tp": 0.773284,
+      "sl": 0.764559,
+      "generated_at": 1797633061.2655177
     }
   ]
 }
