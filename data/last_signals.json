@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797633061.2657082,
+  "generated_at": 1797658074.7078226,
   "signals": [
     {
-      "id": "ethereum",
-      "symbol": "ETH",
-      "name": "Ethereum",
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
       "direction": "long",
-      "entry": 1501.537593,
-      "tp": 1515.069543,
-      "sl": 1492.516293,
-      "generated_at": 1797633061.2654977
+      "entry": 46925.332353,
+      "tp": 47305.219642,
+      "sl": 46672.07416,
+      "generated_at": 1797658074.7076118
     },
     {
-      "id": "bittensor",
-      "symbol": "TAO",
-      "name": "Bittensor",
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
       "direction": "long",
-      "entry": 164.63887,
-      "tp": 166.584217,
-      "sl": 163.341973,
-      "generated_at": 1797633061.2655036
+      "entry": 59.642302,
+      "tp": 60.393878,
+      "sl": 59.141251,
+      "generated_at": 1797658074.7076185
     },
     {
       "id": "quant-network",
       "symbol": "QNT",
       "name": "Quant",
       "direction": "long",
-      "entry": 122.57097,
-      "tp": 123.880019,
-      "sl": 121.698271,
-      "generated_at": 1797633061.2655103
+      "entry": 123.554305,
+      "tp": 124.385667,
+      "sl": 123.000064,
+      "generated_at": 1797658074.7076252
     },
     {
-      "id": "aave",
-      "symbol": "AAVE",
-      "name": "Aave",
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
       "direction": "long",
-      "entry": 96.461325,
-      "tp": 97.430203,
-      "sl": 95.815407,
-      "generated_at": 1797633061.2655146
+      "entry": 7.97073,
+      "tp": 8.060455,
+      "sl": 7.910914,
+      "generated_at": 1797658074.7076292
     },
     {
-      "id": "ripple",
-      "symbol": "XRP",
-      "name": "XRP",
+      "id": "whitebit",
+      "symbol": "WBT",
+      "name": "WhiteBIT Coin",
       "direction": "long",
-      "entry": 0.768049,
-      "tp": 0.773284,
-      "sl": 0.764559,
-      "generated_at": 1797633061.2655177
+      "entry": 49.135944,
+      "tp": 49.550973,
+      "sl": 48.859259,
+      "generated_at": 1797658074.707632
     }
   ]
 }
