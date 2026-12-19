@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797682221.5941296,
+  "generated_at": 1797700468.4734573,
   "signals": [
     {
-      "id": "bitcoin",
-      "symbol": "BTC",
-      "name": "Bitcoin",
+      "id": "morpho",
+      "symbol": "MORPHO",
+      "name": "Morpho",
       "direction": "long",
-      "entry": 47200.660521,
-      "tp": 47501.446917,
-      "sl": 47000.136257,
-      "generated_at": 1797682221.5937512
+      "entry": 1.739368,
+      "tp": 1.765581,
+      "sl": 1.721893,
+      "generated_at": 1797700468.4731166
+    },
+    {
+      "id": "bittensor",
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "direction": "long",
+      "entry": 181.060692,
+      "tp": 183.444836,
+      "sl": 179.471263,
+      "generated_at": 1797700468.4731257
+    },
+    {
+      "id": "just",
+      "symbol": "JST",
+      "name": "JUST",
+      "direction": "long",
+      "entry": 0.162786,
+      "tp": 0.163477,
+      "sl": 0.162325,
+      "generated_at": 1797700468.473134
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
       "direction": "long",
-      "entry": 60.250882,
-      "tp": 60.747122,
-      "sl": 59.920055,
-      "generated_at": 1797682221.593759
+      "entry": 60.127292,
+      "tp": 60.458198,
+      "sl": 59.906687,
+      "generated_at": 1797700468.4731393
     },
     {
-      "id": "binancecoin",
-      "symbol": "BNB",
-      "name": "BNB",
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
       "direction": "long",
-      "entry": 455.157805,
-      "tp": 457.579081,
-      "sl": 453.543621,
-      "generated_at": 1797682221.5937653
-    },
-    {
-      "id": "ripple",
-      "symbol": "XRP",
-      "name": "XRP",
-      "direction": "long",
-      "entry": 0.798601,
-      "tp": 0.803736,
-      "sl": 0.795178,
-      "generated_at": 1797682221.5937684
-    },
-    {
-      "id": "whitebit",
-      "symbol": "WBT",
-      "name": "WhiteBIT Coin",
-      "direction": "long",
-      "entry": 49.481568,
-      "tp": 49.797781,
-      "sl": 49.270759,
-      "generated_at": 1797682221.5937717
+      "entry": 377.016991,
+      "tp": 381.147601,
+      "sl": 374.26325,
+      "generated_at": 1797700468.4731438
     }
   ]
 }
