@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797658074.7078226,
+  "generated_at": 1797682221.5941296,
   "signals": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "direction": "long",
-      "entry": 46925.332353,
-      "tp": 47305.219642,
-      "sl": 46672.07416,
-      "generated_at": 1797658074.7076118
+      "entry": 47200.660521,
+      "tp": 47501.446917,
+      "sl": 47000.136257,
+      "generated_at": 1797682221.5937512
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
       "direction": "long",
-      "entry": 59.642302,
-      "tp": 60.393878,
-      "sl": 59.141251,
-      "generated_at": 1797658074.7076185
+      "entry": 60.250882,
+      "tp": 60.747122,
+      "sl": 59.920055,
+      "generated_at": 1797682221.593759
     },
     {
-      "id": "quant-network",
-      "symbol": "QNT",
-      "name": "Quant",
+      "id": "binancecoin",
+      "symbol": "BNB",
+      "name": "BNB",
       "direction": "long",
-      "entry": 123.554305,
-      "tp": 124.385667,
-      "sl": 123.000064,
-      "generated_at": 1797658074.7076252
+      "entry": 455.157805,
+      "tp": 457.579081,
+      "sl": 453.543621,
+      "generated_at": 1797682221.5937653
     },
     {
-      "id": "chainlink",
-      "symbol": "LINK",
-      "name": "Chainlink",
+      "id": "ripple",
+      "symbol": "XRP",
+      "name": "XRP",
       "direction": "long",
-      "entry": 7.97073,
-      "tp": 8.060455,
-      "sl": 7.910914,
-      "generated_at": 1797658074.7076292
+      "entry": 0.798601,
+      "tp": 0.803736,
+      "sl": 0.795178,
+      "generated_at": 1797682221.5937684
     },
     {
       "id": "whitebit",
       "symbol": "WBT",
       "name": "WhiteBIT Coin",
       "direction": "long",
-      "entry": 49.135944,
-      "tp": 49.550973,
-      "sl": 48.859259,
-      "generated_at": 1797658074.707632
+      "entry": 49.481568,
+      "tp": 49.797781,
+      "sl": 49.270759,
+      "generated_at": 1797682221.5937717
     }
   ]
 }
