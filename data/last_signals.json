@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797700468.4734573,
+  "generated_at": 1797715724.538341,
   "signals": [
     {
-      "id": "morpho",
-      "symbol": "MORPHO",
-      "name": "Morpho",
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
       "direction": "long",
-      "entry": 1.739368,
-      "tp": 1.765581,
-      "sl": 1.721893,
-      "generated_at": 1797700468.4731166
+      "entry": 378.005419,
+      "tp": 382.714451,
+      "sl": 374.866065,
+      "generated_at": 1797715724.5379887
+    },
+    {
+      "id": "uniswap",
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "direction": "long",
+      "entry": 4.508586,
+      "tp": 4.550634,
+      "sl": 4.480554,
+      "generated_at": 1797715724.5379953
+    },
+    {
+      "id": "the-open-network",
+      "symbol": "GRAM",
+      "name": "Gram (prev. Toncoin)",
+      "direction": "long",
+      "entry": 0.770555,
+      "tp": 0.776045,
+      "sl": 0.766894,
+      "generated_at": 1797715724.5380023
     },
     {
       "id": "bittensor",
       "symbol": "TAO",
       "name": "Bittensor",
       "direction": "long",
-      "entry": 181.060692,
-      "tp": 183.444836,
-      "sl": 179.471263,
-      "generated_at": 1797700468.4731257
+      "entry": 178.48938,
+      "tp": 180.750965,
+      "sl": 176.981657,
+      "generated_at": 1797715724.538006
     },
     {
-      "id": "just",
-      "symbol": "JST",
-      "name": "JUST",
+      "id": "ethena",
+      "symbol": "ENA",
+      "name": "Ethena",
       "direction": "long",
-      "entry": 0.162786,
-      "tp": 0.163477,
-      "sl": 0.162325,
-      "generated_at": 1797700468.473134
-    },
-    {
-      "id": "solana",
-      "symbol": "SOL",
-      "name": "Solana",
-      "direction": "long",
-      "entry": 60.127292,
-      "tp": 60.458198,
-      "sl": 59.906687,
-      "generated_at": 1797700468.4731393
-    },
-    {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
-      "direction": "long",
-      "entry": 377.016991,
-      "tp": 381.147601,
-      "sl": 374.26325,
-      "generated_at": 1797700468.4731438
+      "entry": 0.132594,
+      "tp": 0.134147,
+      "sl": 0.131558,
+      "generated_at": 1797715724.5380096
     }
   ]
 }
