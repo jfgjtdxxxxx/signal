@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797742760.0138426,
+  "generated_at": 1797769023.4617279,
   "signals": [
     {
-      "id": "open-usd",
-      "symbol": "OUSD",
-      "name": "Open USD",
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
       "direction": "long",
-      "entry": 1.000138,
-      "tp": 1.000467,
-      "sl": 0.999918,
-      "generated_at": 1797742760.0135624
+      "entry": 7.922195,
+      "tp": 7.946781,
+      "sl": 7.905805,
+      "generated_at": 1797769023.461357
     },
     {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
+      "id": "algorand",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "direction": "long",
-      "entry": 29.485487,
-      "tp": 29.860919,
-      "sl": 29.235199,
-      "generated_at": 1797742760.013571
+      "entry": 0.108668,
+      "tp": 0.110233,
+      "sl": 0.107625,
+      "generated_at": 1797769023.4613638
     },
     {
-      "id": "usdgo",
-      "symbol": "USDGO",
-      "name": "USDGO",
+      "id": "ethereum-classic",
+      "symbol": "ETC",
+      "name": "Ethereum Classic",
       "direction": "long",
-      "entry": 0.999968,
-      "tp": 1.000056,
-      "sl": 0.999908,
-      "generated_at": 1797742760.0135796
+      "entry": 5.031255,
+      "tp": 5.051406,
+      "sl": 5.017821,
+      "generated_at": 1797769023.4613705
     },
     {
-      "id": "arbitrum",
-      "symbol": "ARB",
-      "name": "Arbitrum",
+      "id": "sofiusd",
+      "symbol": "SOFID",
+      "name": "SoFiUSD",
       "direction": "long",
-      "entry": 0.113934,
-      "tp": 0.114977,
-      "sl": 0.113239,
-      "generated_at": 1797742760.0135849
+      "entry": 0.999804,
+      "tp": 0.999977,
+      "sl": 0.999689,
+      "generated_at": 1797769023.4613745
     },
     {
-      "id": "ethena",
-      "symbol": "ENA",
-      "name": "Ethena",
+      "id": "usual-usd",
+      "symbol": "USD0",
+      "name": "Usual USD",
       "direction": "long",
-      "entry": 0.128468,
-      "tp": 0.131254,
-      "sl": 0.126611,
-      "generated_at": 1797742760.0135896
+      "entry": 0.99836,
+      "tp": 0.998426,
+      "sl": 0.998316,
+      "generated_at": 1797769023.4613786
     }
   ]
 }
