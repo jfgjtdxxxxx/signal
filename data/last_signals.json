@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797787773.4746885,
+  "generated_at": 1797803100.883086,
   "signals": [
     {
       "id": "venice-token",
       "symbol": "VVV",
       "name": "Venice Token",
       "direction": "long",
-      "entry": 31.297428,
-      "tp": 31.772486,
-      "sl": 30.980723,
-      "generated_at": 1797787773.4742882
-    },
-    {
-      "id": "solana",
-      "symbol": "SOL",
-      "name": "Solana",
-      "direction": "long",
-      "entry": 60.224204,
-      "tp": 60.671915,
-      "sl": 59.92573,
-      "generated_at": 1797787773.4742959
-    },
-    {
-      "id": "litecoin",
-      "symbol": "LTC",
-      "name": "Litecoin",
-      "direction": "long",
-      "entry": 43.820798,
-      "tp": 44.131931,
-      "sl": 43.613376,
-      "generated_at": 1797787773.4743035
-    },
-    {
-      "id": "open-usd",
-      "symbol": "OUSD",
-      "name": "Open USD",
-      "direction": "long",
-      "entry": 1.000515,
-      "tp": 1.001129,
-      "sl": 1.000106,
-      "generated_at": 1797787773.4743078
+      "entry": 31.84694,
+      "tp": 32.545099,
+      "sl": 31.381501,
+      "generated_at": 1797803100.8827972
     },
     {
       "id": "algorand",
       "symbol": "ALGO",
       "name": "Algorand",
       "direction": "long",
-      "entry": 0.109265,
-      "tp": 0.111139,
-      "sl": 0.108016,
-      "generated_at": 1797787773.4743114
+      "entry": 0.111388,
+      "tp": 0.113491,
+      "sl": 0.109987,
+      "generated_at": 1797803100.8828058
+    },
+    {
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "direction": "long",
+      "entry": 67.546862,
+      "tp": 68.14518,
+      "sl": 67.147984,
+      "generated_at": 1797803100.8828144
+    },
+    {
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
+      "direction": "long",
+      "entry": 388.243796,
+      "tp": 391.984772,
+      "sl": 385.749811,
+      "generated_at": 1797803100.88282
+    },
+    {
+      "id": "litecoin",
+      "symbol": "LTC",
+      "name": "Litecoin",
+      "direction": "long",
+      "entry": 43.773895,
+      "tp": 44.050423,
+      "sl": 43.589543,
+      "generated_at": 1797803100.8828244
     }
   ]
 }
