@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797865887.500383,
+  "generated_at": 1797893425.0994792,
   "signals": [
     {
-      "id": "just",
-      "symbol": "JST",
-      "name": "JUST",
+      "id": "usdgo",
+      "symbol": "USDGO",
+      "name": "USDGO",
       "direction": "long",
-      "entry": 0.160946,
-      "tp": 0.16151,
-      "sl": 0.16057,
-      "generated_at": 1797865887.5000327
+      "entry": 0.999976,
+      "tp": 1.000125,
+      "sl": 0.999876,
+      "generated_at": 1797893425.099143
     },
     {
-      "id": "societe-generale-forge-eurcv",
-      "symbol": "EURCV",
-      "name": "EUR CoinVertible",
+      "id": "open-usd",
+      "symbol": "OUSD",
+      "name": "Open USD",
       "direction": "long",
-      "entry": 1.070517,
-      "tp": 1.071399,
-      "sl": 1.069929,
-      "generated_at": 1797865887.500041
+      "entry": 0.999501,
+      "tp": 0.999826,
+      "sl": 0.999283,
+      "generated_at": 1797893425.099151
     },
     {
       "id": "sofiusd",
       "symbol": "SOFID",
       "name": "SoFiUSD",
       "direction": "long",
-      "entry": 0.999732,
-      "tp": 0.999892,
-      "sl": 0.999624,
-      "generated_at": 1797865887.5000496
+      "entry": 0.999543,
+      "tp": 0.999751,
+      "sl": 0.999405,
+      "generated_at": 1797893425.0991583
     },
     {
-      "id": "tron",
-      "symbol": "TRX",
-      "name": "TRON",
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
       "direction": "long",
-      "entry": 0.279933,
-      "tp": 0.280635,
-      "sl": 0.279466,
-      "generated_at": 1797865887.500055
+      "entry": 44964.433942,
+      "tp": 45123.792084,
+      "sl": 44858.195181,
+      "generated_at": 1797893425.0991642
     },
     {
-      "id": "leo-token",
-      "symbol": "LEO",
-      "name": "LEO Token",
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
       "direction": "long",
-      "entry": 8.900838,
-      "tp": 8.914663,
-      "sl": 8.891622,
-      "generated_at": 1797865887.5000598
+      "entry": 1483.083807,
+      "tp": 1491.094845,
+      "sl": 1477.743114,
+      "generated_at": 1797893425.0991685
     }
   ]
 }
