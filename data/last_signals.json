@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797803100.883086,
+  "generated_at": 1797830650.3933818,
   "signals": [
     {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
+      "id": "tether-gold",
+      "symbol": "XAUT",
+      "name": "Tether Gold",
       "direction": "long",
-      "entry": 31.84694,
-      "tp": 32.545099,
-      "sl": 31.381501,
-      "generated_at": 1797803100.8827972
-    },
-    {
-      "id": "algorand",
-      "symbol": "ALGO",
-      "name": "Algorand",
-      "direction": "long",
-      "entry": 0.111388,
-      "tp": 0.113491,
-      "sl": 0.109987,
-      "generated_at": 1797803100.8828058
+      "entry": 3647.357328,
+      "tp": 3655.775666,
+      "sl": 3641.745103,
+      "generated_at": 1797830650.3930066
     },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
       "direction": "long",
-      "entry": 67.546862,
-      "tp": 68.14518,
-      "sl": 67.147984,
-      "generated_at": 1797803100.8828144
+      "entry": 67.490813,
+      "tp": 68.088261,
+      "sl": 67.092515,
+      "generated_at": 1797830650.3930142
     },
     {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
+      "id": "pax-gold",
+      "symbol": "PAXG",
+      "name": "PAX Gold",
       "direction": "long",
-      "entry": 388.243796,
-      "tp": 391.984772,
-      "sl": 385.749811,
-      "generated_at": 1797803100.88282
+      "entry": 3638.744849,
+      "tp": 3647.336388,
+      "sl": 3633.017156,
+      "generated_at": 1797830650.3930209
     },
     {
-      "id": "litecoin",
-      "symbol": "LTC",
-      "name": "Litecoin",
+      "id": "societe-generale-forge-eurcv",
+      "symbol": "EURCV",
+      "name": "EUR CoinVertible",
       "direction": "long",
-      "entry": 43.773895,
-      "tp": 44.050423,
-      "sl": 43.589543,
-      "generated_at": 1797803100.8828244
+      "entry": 1.067546,
+      "tp": 1.068163,
+      "sl": 1.067135,
+      "generated_at": 1797830650.3930254
+    },
+    {
+      "id": "beldex",
+      "symbol": "BDX",
+      "name": "Beldex",
+      "direction": "long",
+      "entry": 0.067975,
+      "tp": 0.068411,
+      "sl": 0.067684,
+      "generated_at": 1797830650.3930285
     }
   ]
 }
