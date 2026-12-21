@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797830650.3933818,
+  "generated_at": 1797865887.500383,
   "signals": [
     {
-      "id": "tether-gold",
-      "symbol": "XAUT",
-      "name": "Tether Gold",
+      "id": "just",
+      "symbol": "JST",
+      "name": "JUST",
       "direction": "long",
-      "entry": 3647.357328,
-      "tp": 3655.775666,
-      "sl": 3641.745103,
-      "generated_at": 1797830650.3930066
-    },
-    {
-      "id": "hyperliquid",
-      "symbol": "HYPE",
-      "name": "Hyperliquid",
-      "direction": "long",
-      "entry": 67.490813,
-      "tp": 68.088261,
-      "sl": 67.092515,
-      "generated_at": 1797830650.3930142
-    },
-    {
-      "id": "pax-gold",
-      "symbol": "PAXG",
-      "name": "PAX Gold",
-      "direction": "long",
-      "entry": 3638.744849,
-      "tp": 3647.336388,
-      "sl": 3633.017156,
-      "generated_at": 1797830650.3930209
+      "entry": 0.160946,
+      "tp": 0.16151,
+      "sl": 0.16057,
+      "generated_at": 1797865887.5000327
     },
     {
       "id": "societe-generale-forge-eurcv",
       "symbol": "EURCV",
       "name": "EUR CoinVertible",
       "direction": "long",
-      "entry": 1.067546,
-      "tp": 1.068163,
-      "sl": 1.067135,
-      "generated_at": 1797830650.3930254
+      "entry": 1.070517,
+      "tp": 1.071399,
+      "sl": 1.069929,
+      "generated_at": 1797865887.500041
     },
     {
-      "id": "beldex",
-      "symbol": "BDX",
-      "name": "Beldex",
+      "id": "sofiusd",
+      "symbol": "SOFID",
+      "name": "SoFiUSD",
       "direction": "long",
-      "entry": 0.067975,
-      "tp": 0.068411,
-      "sl": 0.067684,
-      "generated_at": 1797830650.3930285
+      "entry": 0.999732,
+      "tp": 0.999892,
+      "sl": 0.999624,
+      "generated_at": 1797865887.5000496
+    },
+    {
+      "id": "tron",
+      "symbol": "TRX",
+      "name": "TRON",
+      "direction": "long",
+      "entry": 0.279933,
+      "tp": 0.280635,
+      "sl": 0.279466,
+      "generated_at": 1797865887.500055
+    },
+    {
+      "id": "leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
+      "direction": "long",
+      "entry": 8.900838,
+      "tp": 8.914663,
+      "sl": 8.891622,
+      "generated_at": 1797865887.5000598
     }
   ]
 }
