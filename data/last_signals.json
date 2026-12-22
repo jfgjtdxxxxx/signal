@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797893425.0994792,
+  "generated_at": 1797921815.1003351,
   "signals": [
+    {
+      "id": "avalanche-2",
+      "symbol": "AVAX",
+      "name": "Avalanche",
+      "direction": "long",
+      "entry": 5.657593,
+      "tp": 5.686981,
+      "sl": 5.638,
+      "generated_at": 1797921815.0999236
+    },
+    {
+      "id": "ondo-us-dollar-yield",
+      "symbol": "USDY",
+      "name": "Ondo US Dollar Yield",
+      "direction": "long",
+      "entry": 1.157071,
+      "tp": 1.157684,
+      "sl": 1.156662,
+      "generated_at": 1797921815.0999315
+    },
+    {
+      "id": "just",
+      "symbol": "JST",
+      "name": "JUST",
+      "direction": "long",
+      "entry": 0.161592,
+      "tp": 0.16214,
+      "sl": 0.161226,
+      "generated_at": 1797921815.0999396
+    },
     {
       "id": "usdgo",
       "symbol": "USDGO",
       "name": "USDGO",
       "direction": "long",
-      "entry": 0.999976,
-      "tp": 1.000125,
-      "sl": 0.999876,
-      "generated_at": 1797893425.099143
-    },
-    {
-      "id": "open-usd",
-      "symbol": "OUSD",
-      "name": "Open USD",
-      "direction": "long",
-      "entry": 0.999501,
-      "tp": 0.999826,
-      "sl": 0.999283,
-      "generated_at": 1797893425.099151
+      "entry": 1.000043,
+      "tp": 1.000126,
+      "sl": 0.999988,
+      "generated_at": 1797921815.0999439
     },
     {
       "id": "sofiusd",
       "symbol": "SOFID",
       "name": "SoFiUSD",
       "direction": "long",
-      "entry": 0.999543,
-      "tp": 0.999751,
-      "sl": 0.999405,
-      "generated_at": 1797893425.0991583
-    },
-    {
-      "id": "bitcoin",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "direction": "long",
-      "entry": 44964.433942,
-      "tp": 45123.792084,
-      "sl": 44858.195181,
-      "generated_at": 1797893425.0991642
-    },
-    {
-      "id": "ethereum",
-      "symbol": "ETH",
-      "name": "Ethereum",
-      "direction": "long",
-      "entry": 1483.083807,
-      "tp": 1491.094845,
-      "sl": 1477.743114,
-      "generated_at": 1797893425.0991685
+      "entry": 0.999731,
+      "tp": 0.999966,
+      "sl": 0.999573,
+      "generated_at": 1797921815.099948
     }
   ]
 }
