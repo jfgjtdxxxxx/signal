@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797921815.1003351,
+  "generated_at": 1797958635.878686,
   "signals": [
-    {
-      "id": "avalanche-2",
-      "symbol": "AVAX",
-      "name": "Avalanche",
-      "direction": "long",
-      "entry": 5.657593,
-      "tp": 5.686981,
-      "sl": 5.638,
-      "generated_at": 1797921815.0999236
-    },
-    {
-      "id": "ondo-us-dollar-yield",
-      "symbol": "USDY",
-      "name": "Ondo US Dollar Yield",
-      "direction": "long",
-      "entry": 1.157071,
-      "tp": 1.157684,
-      "sl": 1.156662,
-      "generated_at": 1797921815.0999315
-    },
     {
       "id": "just",
       "symbol": "JST",
       "name": "JUST",
       "direction": "long",
-      "entry": 0.161592,
-      "tp": 0.16214,
-      "sl": 0.161226,
-      "generated_at": 1797921815.0999396
+      "entry": 0.162792,
+      "tp": 0.163183,
+      "sl": 0.162531,
+      "generated_at": 1797958635.8779724
     },
     {
-      "id": "usdgo",
-      "symbol": "USDGO",
-      "name": "USDGO",
+      "id": "societe-generale-forge-eurcv",
+      "symbol": "EURCV",
+      "name": "EUR CoinVertible",
       "direction": "long",
-      "entry": 1.000043,
-      "tp": 1.000126,
-      "sl": 0.999988,
-      "generated_at": 1797921815.0999439
+      "entry": 1.069848,
+      "tp": 1.070521,
+      "sl": 1.0694,
+      "generated_at": 1797958635.87798
     },
     {
       "id": "sofiusd",
       "symbol": "SOFID",
       "name": "SoFiUSD",
       "direction": "long",
-      "entry": 0.999731,
-      "tp": 0.999966,
-      "sl": 0.999573,
-      "generated_at": 1797921815.099948
+      "entry": 0.999737,
+      "tp": 0.999866,
+      "sl": 0.99965,
+      "generated_at": 1797958635.8779886
+    },
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "direction": "long",
+      "entry": 57.485185,
+      "tp": 57.955545,
+      "sl": 57.171611,
+      "generated_at": 1797958635.877994
+    },
+    {
+      "id": "quant-network",
+      "symbol": "QNT",
+      "name": "Quant",
+      "direction": "long",
+      "entry": 115.246099,
+      "tp": 116.193257,
+      "sl": 114.614661,
+      "generated_at": 1797958635.8779979
     }
   ]
 }
