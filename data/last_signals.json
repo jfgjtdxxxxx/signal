@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798033945.89993,
+  "generated_at": 1798059194.114616,
   "signals": [
     {
-      "id": "kaspa",
-      "symbol": "KAS",
-      "name": "Kaspa",
+      "id": "sky",
+      "symbol": "SKY",
+      "name": "Sky",
       "direction": "long",
-      "entry": 0.022342,
-      "tp": 0.022666,
-      "sl": 0.022126,
-      "generated_at": 1798033945.8995478
-    },
-    {
-      "id": "ondo-finance",
-      "symbol": "ONDO",
-      "name": "Ondo",
-      "direction": "long",
-      "entry": 0.155675,
-      "tp": 0.156972,
-      "sl": 0.154811,
-      "generated_at": 1798033945.8995545
+      "entry": 0.044921,
+      "tp": 0.045486,
+      "sl": 0.044545,
+      "generated_at": 1798059194.1142106
     },
     {
       "id": "ethena",
       "symbol": "ENA",
       "name": "Ethena",
       "direction": "long",
-      "entry": 0.120023,
-      "tp": 0.121542,
-      "sl": 0.119011,
-      "generated_at": 1798033945.899562
-    },
-    {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "direction": "long",
-      "entry": 30.017201,
-      "tp": 30.328115,
-      "sl": 29.809925,
-      "generated_at": 1798033945.8995662
+      "entry": 0.126928,
+      "tp": 0.128902,
+      "sl": 0.125612,
+      "generated_at": 1798059194.1142168
     },
     {
       "id": "worldcoin-wld",
       "symbol": "WLD",
       "name": "Worldcoin",
       "direction": "long",
-      "entry": 0.24453,
-      "tp": 0.247462,
-      "sl": 0.242575,
-      "generated_at": 1798033945.89957
+      "entry": 0.256481,
+      "tp": 0.261364,
+      "sl": 0.253226,
+      "generated_at": 1798059194.1142232
+    },
+    {
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "direction": "long",
+      "entry": 0.002774,
+      "tp": 0.002826,
+      "sl": 0.002739,
+      "generated_at": 1798059194.1142273
+    },
+    {
+      "id": "kaspa",
+      "symbol": "KAS",
+      "name": "Kaspa",
+      "direction": "long",
+      "entry": 0.022769,
+      "tp": 0.023053,
+      "sl": 0.02258,
+      "generated_at": 1798059194.114231
     }
   ]
 }
