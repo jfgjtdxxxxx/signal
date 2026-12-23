@@ -1,55 +1,55 @@
 {
-  "generated_at": 1797981327.1677935,
+  "generated_at": 1798005775.3810253,
   "signals": [
     {
-      "id": "dogecoin",
-      "symbol": "DOGE",
-      "name": "Dogecoin",
+      "id": "zcash",
+      "symbol": "ZEC",
+      "name": "Zcash",
       "direction": "long",
-      "entry": 0.051622,
-      "tp": 0.052322,
-      "sl": 0.051155,
-      "generated_at": 1797981327.1673913
+      "entry": 709.231696,
+      "tp": 744.633284,
+      "sl": 685.630637,
+      "generated_at": 1798005775.3807535
     },
     {
-      "id": "worldcoin-wld",
-      "symbol": "WLD",
-      "name": "Worldcoin",
+      "id": "algorand",
+      "symbol": "ALGO",
+      "name": "Algorand",
       "direction": "long",
-      "entry": 0.256001,
-      "tp": 0.262668,
-      "sl": 0.251557,
-      "generated_at": 1797981327.1673996
-    },
-    {
-      "id": "jupiter-exchange-solana",
-      "symbol": "JUP",
-      "name": "Jupiter",
-      "direction": "long",
-      "entry": 0.199204,
-      "tp": 0.202258,
-      "sl": 0.197168,
-      "generated_at": 1797981327.1674073
-    },
-    {
-      "id": "kaspa",
-      "symbol": "KAS",
-      "name": "Kaspa",
-      "direction": "long",
-      "entry": 0.022418,
-      "tp": 0.022718,
-      "sl": 0.022218,
-      "generated_at": 1797981327.167412
+      "entry": 0.108817,
+      "tp": 0.109777,
+      "sl": 0.108176,
+      "generated_at": 1798005775.380758
     },
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "direction": "long",
-      "entry": 48673.152637,
-      "tp": 49257.977644,
-      "sl": 48283.269298,
-      "generated_at": 1797981327.1674168
+      "entry": 47009.334631,
+      "tp": 47727.823067,
+      "sl": 46530.342341,
+      "generated_at": 1798005775.380763
+    },
+    {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "direction": "long",
+      "entry": 1519.042437,
+      "tp": 1538.564043,
+      "sl": 1506.028032,
+      "generated_at": 1798005775.3807657
+    },
+    {
+      "id": "ripple",
+      "symbol": "XRP",
+      "name": "XRP",
+      "direction": "long",
+      "entry": 0.762823,
+      "tp": 0.772936,
+      "sl": 0.756082,
+      "generated_at": 1798005775.3807683
     }
   ]
 }
