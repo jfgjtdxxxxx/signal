@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798109538.3341963,
+  "generated_at": 1798138674.8303444,
   "signals": [
+    {
+      "id": "ripple",
+      "symbol": "XRP",
+      "name": "XRP",
+      "direction": "long",
+      "entry": 0.805142,
+      "tp": 0.81215,
+      "sl": 0.800471,
+      "generated_at": 1798138674.8300157
+    },
+    {
+      "id": "zcash",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "direction": "long",
+      "entry": 758.698029,
+      "tp": 772.497416,
+      "sl": 749.498438,
+      "generated_at": 1798138674.8300245
+    },
     {
       "id": "monero",
       "symbol": "XMR",
       "name": "Monero",
       "direction": "long",
-      "entry": 372.83563,
-      "tp": 376.588128,
-      "sl": 370.333965,
-      "generated_at": 1798109538.3339696
+      "entry": 389.318537,
+      "tp": 392.892025,
+      "sl": 386.936212,
+      "generated_at": 1798138674.830032
     },
     {
-      "id": "worldcoin-wld",
-      "symbol": "WLD",
-      "name": "Worldcoin",
+      "id": "hedera-hashgraph",
+      "symbol": "HBAR",
+      "name": "Hedera",
       "direction": "long",
-      "entry": 0.264266,
-      "tp": 0.266341,
-      "sl": 0.262883,
-      "generated_at": 1798109538.3339758
+      "entry": 0.047301,
+      "tp": 0.047726,
+      "sl": 0.047018,
+      "generated_at": 1798138674.8300364
     },
     {
-      "id": "ondo-finance",
-      "symbol": "ONDO",
-      "name": "Ondo",
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
       "direction": "long",
-      "entry": 0.165744,
-      "tp": 0.16694,
-      "sl": 0.164946,
-      "generated_at": 1798109538.3339822
-    },
-    {
-      "id": "lighter",
-      "symbol": "LIT",
-      "name": "Lighter",
-      "direction": "long",
-      "entry": 2.414627,
-      "tp": 2.439386,
-      "sl": 2.398121,
-      "generated_at": 1798109538.333986
-    },
-    {
-      "id": "near",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
-      "direction": "long",
-      "entry": 2.259715,
-      "tp": 2.278057,
-      "sl": 2.247486,
-      "generated_at": 1798109538.3339891
+      "entry": 0.003,
+      "tp": 0.003041,
+      "sl": 0.002973,
+      "generated_at": 1798138674.8300412
     }
   ]
 }
