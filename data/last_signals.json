@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798059194.114616,
+  "generated_at": 1798076390.3851058,
   "signals": [
-    {
-      "id": "sky",
-      "symbol": "SKY",
-      "name": "Sky",
-      "direction": "long",
-      "entry": 0.044921,
-      "tp": 0.045486,
-      "sl": 0.044545,
-      "generated_at": 1798059194.1142106
-    },
     {
       "id": "ethena",
       "symbol": "ENA",
       "name": "Ethena",
       "direction": "long",
-      "entry": 0.126928,
-      "tp": 0.128902,
-      "sl": 0.125612,
-      "generated_at": 1798059194.1142168
+      "entry": 0.125937,
+      "tp": 0.127589,
+      "sl": 0.124835,
+      "generated_at": 1798076390.3848925
     },
     {
       "id": "worldcoin-wld",
       "symbol": "WLD",
       "name": "Worldcoin",
       "direction": "long",
-      "entry": 0.256481,
-      "tp": 0.261364,
-      "sl": 0.253226,
-      "generated_at": 1798059194.1142232
+      "entry": 0.256548,
+      "tp": 0.261212,
+      "sl": 0.253438,
+      "generated_at": 1798076390.3848987
     },
     {
       "id": "pump-fun",
       "symbol": "PUMP",
       "name": "Pump.fun",
       "direction": "long",
-      "entry": 0.002774,
-      "tp": 0.002826,
-      "sl": 0.002739,
-      "generated_at": 1798059194.1142273
+      "entry": 0.002775,
+      "tp": 0.002835,
+      "sl": 0.002735,
+      "generated_at": 1798076390.3849049
     },
     {
-      "id": "kaspa",
-      "symbol": "KAS",
-      "name": "Kaspa",
+      "id": "bitway",
+      "symbol": "BTW",
+      "name": "Bitway",
       "direction": "long",
-      "entry": 0.022769,
-      "tp": 0.023053,
-      "sl": 0.02258,
-      "generated_at": 1798059194.114231
+      "entry": 1.20728,
+      "tp": 1.291123,
+      "sl": 1.151384,
+      "generated_at": 1798076390.384909
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "direction": "long",
+      "entry": 0.161563,
+      "tp": 0.16334,
+      "sl": 0.160378,
+      "generated_at": 1798076390.3849127
     }
   ]
 }
