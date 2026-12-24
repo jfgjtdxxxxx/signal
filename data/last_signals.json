@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798076390.3851058,
+  "generated_at": 1798109538.3341963,
   "signals": [
     {
-      "id": "ethena",
-      "symbol": "ENA",
-      "name": "Ethena",
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
       "direction": "long",
-      "entry": 0.125937,
-      "tp": 0.127589,
-      "sl": 0.124835,
-      "generated_at": 1798076390.3848925
+      "entry": 372.83563,
+      "tp": 376.588128,
+      "sl": 370.333965,
+      "generated_at": 1798109538.3339696
     },
     {
       "id": "worldcoin-wld",
       "symbol": "WLD",
       "name": "Worldcoin",
       "direction": "long",
-      "entry": 0.256548,
-      "tp": 0.261212,
-      "sl": 0.253438,
-      "generated_at": 1798076390.3848987
-    },
-    {
-      "id": "pump-fun",
-      "symbol": "PUMP",
-      "name": "Pump.fun",
-      "direction": "long",
-      "entry": 0.002775,
-      "tp": 0.002835,
-      "sl": 0.002735,
-      "generated_at": 1798076390.3849049
-    },
-    {
-      "id": "bitway",
-      "symbol": "BTW",
-      "name": "Bitway",
-      "direction": "long",
-      "entry": 1.20728,
-      "tp": 1.291123,
-      "sl": 1.151384,
-      "generated_at": 1798076390.384909
+      "entry": 0.264266,
+      "tp": 0.266341,
+      "sl": 0.262883,
+      "generated_at": 1798109538.3339758
     },
     {
       "id": "ondo-finance",
       "symbol": "ONDO",
       "name": "Ondo",
       "direction": "long",
-      "entry": 0.161563,
-      "tp": 0.16334,
-      "sl": 0.160378,
-      "generated_at": 1798076390.3849127
+      "entry": 0.165744,
+      "tp": 0.16694,
+      "sl": 0.164946,
+      "generated_at": 1798109538.3339822
+    },
+    {
+      "id": "lighter",
+      "symbol": "LIT",
+      "name": "Lighter",
+      "direction": "long",
+      "entry": 2.414627,
+      "tp": 2.439386,
+      "sl": 2.398121,
+      "generated_at": 1798109538.333986
+    },
+    {
+      "id": "near",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "direction": "long",
+      "entry": 2.259715,
+      "tp": 2.278057,
+      "sl": 2.247486,
+      "generated_at": 1798109538.3339891
     }
   ]
 }
