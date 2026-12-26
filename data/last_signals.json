@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798248195.024107,
+  "generated_at": 1798279377.1874204,
   "signals": [
     {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
+      "id": "bittensor",
+      "symbol": "TAO",
+      "name": "Bittensor",
       "direction": "long",
-      "entry": 413.424742,
-      "tp": 419.616587,
-      "sl": 409.296845,
-      "generated_at": 1798248195.0238082
+      "entry": 174.254913,
+      "tp": 176.177029,
+      "sl": 172.973502,
+      "generated_at": 1798279377.1870716
     },
     {
-      "id": "near",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
+      "id": "just",
+      "symbol": "JST",
+      "name": "JUST",
       "direction": "long",
-      "entry": 2.259342,
-      "tp": 2.273411,
-      "sl": 2.249962,
-      "generated_at": 1798248195.0238128
+      "entry": 0.170294,
+      "tp": 0.170899,
+      "sl": 0.169891,
+      "generated_at": 1798279377.1870785
     },
     {
-      "id": "quant-network",
-      "symbol": "QNT",
-      "name": "Quant",
+      "id": "leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
       "direction": "long",
-      "entry": 121.265173,
-      "tp": 122.007828,
-      "sl": 120.77007,
-      "generated_at": 1798248195.0238175
+      "entry": 8.905043,
+      "tp": 8.924097,
+      "sl": 8.89234,
+      "generated_at": 1798279377.187085
     },
     {
-      "id": "rain",
-      "symbol": "RAIN",
-      "name": "Rain",
+      "id": "canton-network",
+      "symbol": "CC",
+      "name": "Canton",
       "direction": "long",
-      "entry": 0.001612,
-      "tp": 0.001624,
-      "sl": 0.001603,
-      "generated_at": 1798248195.02382
+      "entry": 0.091775,
+      "tp": 0.092728,
+      "sl": 0.09114,
+      "generated_at": 1798279377.1870887
     },
     {
-      "id": "hyperliquid",
-      "symbol": "HYPE",
-      "name": "Hyperliquid",
+      "id": "venice-token",
+      "symbol": "VVV",
+      "name": "Venice Token",
       "direction": "long",
-      "entry": 69.899764,
-      "tp": 70.290683,
-      "sl": 69.639152,
-      "generated_at": 1798248195.0238228
+      "entry": 32.619472,
+      "tp": 32.842665,
+      "sl": 32.470677,
+      "generated_at": 1798279377.187092
     }
   ]
 }
