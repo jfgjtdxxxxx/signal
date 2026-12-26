@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798225192.1077244,
+  "generated_at": 1798248195.024107,
   "signals": [
-    {
-      "id": "tron",
-      "symbol": "TRX",
-      "name": "TRON",
-      "direction": "long",
-      "entry": 0.286467,
-      "tp": 0.28673,
-      "sl": 0.286291,
-      "generated_at": 1798225192.1074092
-    },
     {
       "id": "monero",
       "symbol": "XMR",
       "name": "Monero",
       "direction": "long",
-      "entry": 398.603136,
-      "tp": 404.399798,
-      "sl": 394.738695,
-      "generated_at": 1798225192.1074145
+      "entry": 413.424742,
+      "tp": 419.616587,
+      "sl": 409.296845,
+      "generated_at": 1798248195.0238082
     },
     {
-      "id": "canton-network",
-      "symbol": "CC",
-      "name": "Canton",
+      "id": "near",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
       "direction": "long",
-      "entry": 0.086912,
-      "tp": 0.087801,
-      "sl": 0.086319,
-      "generated_at": 1798225192.1074202
+      "entry": 2.259342,
+      "tp": 2.273411,
+      "sl": 2.249962,
+      "generated_at": 1798248195.0238128
     },
     {
-      "id": "pax-gold",
-      "symbol": "PAXG",
-      "name": "PAX Gold",
+      "id": "quant-network",
+      "symbol": "QNT",
+      "name": "Quant",
       "direction": "long",
-      "entry": 3615.212165,
-      "tp": 3616.359824,
-      "sl": 3614.447059,
-      "generated_at": 1798225192.1074233
+      "entry": 121.265173,
+      "tp": 122.007828,
+      "sl": 120.77007,
+      "generated_at": 1798248195.0238175
     },
     {
-      "id": "just",
-      "symbol": "JST",
-      "name": "JUST",
+      "id": "rain",
+      "symbol": "RAIN",
+      "name": "Rain",
       "direction": "long",
-      "entry": 0.171251,
-      "tp": 0.172092,
-      "sl": 0.17069,
-      "generated_at": 1798225192.1074257
+      "entry": 0.001612,
+      "tp": 0.001624,
+      "sl": 0.001603,
+      "generated_at": 1798248195.02382
+    },
+    {
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "direction": "long",
+      "entry": 69.899764,
+      "tp": 70.290683,
+      "sl": 69.639152,
+      "generated_at": 1798248195.0238228
     }
   ]
 }
