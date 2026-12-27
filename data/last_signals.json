@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798350100.5427885,
+  "generated_at": 1798377608.340058,
   "signals": [
-    {
-      "id": "sky",
-      "symbol": "SKY",
-      "name": "Sky",
-      "direction": "long",
-      "entry": 0.043964,
-      "tp": 0.044154,
-      "sl": 0.043838,
-      "generated_at": 1798350100.5424206
-    },
-    {
-      "id": "tron",
-      "symbol": "TRX",
-      "name": "TRON",
-      "direction": "long",
-      "entry": 0.286347,
-      "tp": 0.286566,
-      "sl": 0.286202,
-      "generated_at": 1798350100.542429
-    },
-    {
-      "id": "tether-gold",
-      "symbol": "XAUT",
-      "name": "Tether Gold",
-      "direction": "long",
-      "entry": 3625.133922,
-      "tp": 3625.948462,
-      "sl": 3624.590895,
-      "generated_at": 1798350100.542438
-    },
     {
       "id": "uniswap",
       "symbol": "UNI",
       "name": "Uniswap",
       "direction": "long",
-      "entry": 4.509527,
-      "tp": 4.537075,
-      "sl": 4.491162,
-      "generated_at": 1798350100.5424433
+      "entry": 4.656931,
+      "tp": 4.701387,
+      "sl": 4.627294,
+      "generated_at": 1798377608.3397293
     },
     {
-      "id": "okb",
-      "symbol": "OKB",
-      "name": "OKB",
+      "id": "bittensor",
+      "symbol": "TAO",
+      "name": "Bittensor",
       "direction": "long",
-      "entry": 83.905057,
-      "tp": 84.476721,
-      "sl": 83.523948,
-      "generated_at": 1798350100.542448
+      "entry": 187.071811,
+      "tp": 188.449329,
+      "sl": 186.153466,
+      "generated_at": 1798377608.3397384
+    },
+    {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "direction": "long",
+      "entry": 1592.00069,
+      "tp": 1597.911525,
+      "sl": 1588.060134,
+      "generated_at": 1798377608.3397474
+    },
+    {
+      "id": "sky",
+      "symbol": "SKY",
+      "name": "Sky",
+      "direction": "long",
+      "entry": 0.044353,
+      "tp": 0.044586,
+      "sl": 0.044198,
+      "generated_at": 1798377608.3397527
+    },
+    {
+      "id": "binancecoin",
+      "symbol": "BNB",
+      "name": "BNB",
+      "direction": "long",
+      "entry": 468.80359,
+      "tp": 470.003913,
+      "sl": 468.003375,
+      "generated_at": 1798377608.3397577
     }
   ]
 }
