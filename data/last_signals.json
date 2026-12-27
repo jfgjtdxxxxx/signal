@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798377608.340058,
+  "generated_at": 1798401393.0742154,
   "signals": [
     {
-      "id": "uniswap",
-      "symbol": "UNI",
-      "name": "Uniswap",
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
       "direction": "long",
-      "entry": 4.656931,
-      "tp": 4.701387,
-      "sl": 4.627294,
-      "generated_at": 1798377608.3397293
+      "entry": 0.003368,
+      "tp": 0.003427,
+      "sl": 0.003329,
+      "generated_at": 1798401393.0738251
     },
     {
-      "id": "bittensor",
-      "symbol": "TAO",
-      "name": "Bittensor",
+      "id": "lighter",
+      "symbol": "LIT",
+      "name": "Lighter",
       "direction": "long",
-      "entry": 187.071811,
-      "tp": 188.449329,
-      "sl": 186.153466,
-      "generated_at": 1798377608.3397384
+      "entry": 2.697574,
+      "tp": 2.726508,
+      "sl": 2.678284,
+      "generated_at": 1798401393.0738318
+    },
+    {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "direction": "long",
+      "entry": 50216.376401,
+      "tp": 50440.058009,
+      "sl": 50067.255329,
+      "generated_at": 1798401393.0738387
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "direction": "long",
-      "entry": 1592.00069,
-      "tp": 1597.911525,
-      "sl": 1588.060134,
-      "generated_at": 1798377608.3397474
+      "entry": 1609.940048,
+      "tp": 1618.774862,
+      "sl": 1604.050172,
+      "generated_at": 1798401393.0738425
     },
     {
-      "id": "sky",
-      "symbol": "SKY",
-      "name": "Sky",
+      "id": "rain",
+      "symbol": "RAIN",
+      "name": "Rain",
       "direction": "long",
-      "entry": 0.044353,
-      "tp": 0.044586,
-      "sl": 0.044198,
-      "generated_at": 1798377608.3397527
-    },
-    {
-      "id": "binancecoin",
-      "symbol": "BNB",
-      "name": "BNB",
-      "direction": "long",
-      "entry": 468.80359,
-      "tp": 470.003913,
-      "sl": 468.003375,
-      "generated_at": 1798377608.3397577
+      "entry": 0.001604,
+      "tp": 0.001613,
+      "sl": 0.001598,
+      "generated_at": 1798401393.073846
     }
   ]
 }
