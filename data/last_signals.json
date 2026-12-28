@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798457292.5434299,
+  "generated_at": 1798497482.6805882,
   "signals": [
     {
-      "id": "usdgo",
-      "symbol": "USDGO",
-      "name": "USDGO",
+      "id": "venice-token",
+      "symbol": "VVV",
+      "name": "Venice Token",
       "direction": "long",
-      "entry": 1.000053,
-      "tp": 1.000136,
-      "sl": 0.999998,
-      "generated_at": 1798457292.5432212
-    },
-    {
-      "id": "leo-token",
-      "symbol": "LEO",
-      "name": "LEO Token",
-      "direction": "long",
-      "entry": 8.973943,
-      "tp": 9.007893,
-      "sl": 8.95131,
-      "generated_at": 1798457292.543228
+      "entry": 35.900548,
+      "tp": 36.694707,
+      "sl": 35.371109,
+      "generated_at": 1798497482.6803055
     },
     {
       "id": "okb",
       "symbol": "OKB",
       "name": "OKB",
       "direction": "long",
-      "entry": 85.093753,
-      "tp": 85.584181,
-      "sl": 84.7668,
-      "generated_at": 1798457292.5432346
+      "entry": 86.541491,
+      "tp": 87.097237,
+      "sl": 86.170994,
+      "generated_at": 1798497482.6803126
     },
     {
-      "id": "sky",
-      "symbol": "SKY",
-      "name": "Sky",
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
       "direction": "long",
-      "entry": 0.045047,
-      "tp": 0.045282,
-      "sl": 0.04489,
-      "generated_at": 1798457292.5432382
+      "entry": 48656.821281,
+      "tp": 48806.128502,
+      "sl": 48557.283135,
+      "generated_at": 1798497482.6803212
     },
     {
-      "id": "xdce-crowd-sale",
-      "symbol": "XDC",
-      "name": "XDC Network",
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
       "direction": "long",
-      "entry": 0.023654,
-      "tp": 0.023684,
-      "sl": 0.023634,
-      "generated_at": 1798457292.5432415
+      "entry": 1558.184797,
+      "tp": 1564.90709,
+      "sl": 1553.703269,
+      "generated_at": 1798497482.6803262
+    },
+    {
+      "id": "near",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "direction": "long",
+      "entry": 2.139813,
+      "tp": 2.154748,
+      "sl": 2.129856,
+      "generated_at": 1798497482.68033
     }
   ]
 }
