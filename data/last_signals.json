@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798528232.014152,
+  "generated_at": 1798565101.0917816,
   "signals": [
+    {
+      "id": "near",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
+      "direction": "long",
+      "entry": 2.269426,
+      "tp": 2.290194,
+      "sl": 2.25558,
+      "generated_at": 1798565101.0915096
+    },
+    {
+      "id": "pieverse",
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "direction": "long",
+      "entry": 4.931537,
+      "tp": 5.036766,
+      "sl": 4.861384,
+      "generated_at": 1798565101.0915139
+    },
+    {
+      "id": "magma-finance",
+      "symbol": "MAGMA",
+      "name": "Magma Finance",
+      "direction": "long",
+      "entry": 3.756352,
+      "tp": 4.109068,
+      "sl": 3.521208,
+      "generated_at": 1798565101.0915189
+    },
+    {
+      "id": "tron",
+      "symbol": "TRX",
+      "name": "TRON",
+      "direction": "long",
+      "entry": 0.286347,
+      "tp": 0.286954,
+      "sl": 0.285942,
+      "generated_at": 1798565101.0915217
+    },
     {
       "id": "zcash",
       "symbol": "ZEC",
       "name": "Zcash",
       "direction": "long",
-      "entry": 823.965674,
-      "tp": 831.726296,
-      "sl": 818.791927,
-      "generated_at": 1798528232.0135953
-    },
-    {
-      "id": "pump-fun",
-      "symbol": "PUMP",
-      "name": "Pump.fun",
-      "direction": "long",
-      "entry": 0.003483,
-      "tp": 0.003537,
-      "sl": 0.003447,
-      "generated_at": 1798528232.0136027
-    },
-    {
-      "id": "algorand",
-      "symbol": "ALGO",
-      "name": "Algorand",
-      "direction": "long",
-      "entry": 0.108928,
-      "tp": 0.110076,
-      "sl": 0.108162,
-      "generated_at": 1798528232.0136113
-    },
-    {
-      "id": "uniswap",
-      "symbol": "UNI",
-      "name": "Uniswap",
-      "direction": "long",
-      "entry": 4.701445,
-      "tp": 4.774497,
-      "sl": 4.652744,
-      "generated_at": 1798528232.0136154
-    },
-    {
-      "id": "venice-token",
-      "symbol": "VVV",
-      "name": "Venice Token",
-      "direction": "long",
-      "entry": 38.165737,
-      "tp": 38.963879,
-      "sl": 37.633642,
-      "generated_at": 1798528232.0136194
+      "entry": 867.20124,
+      "tp": 876.909025,
+      "sl": 860.729383,
+      "generated_at": 1798565101.0915246
     }
   ]
 }
