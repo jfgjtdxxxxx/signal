@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798497482.6805882,
+  "generated_at": 1798528232.014152,
   "signals": [
+    {
+      "id": "zcash",
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "direction": "long",
+      "entry": 823.965674,
+      "tp": 831.726296,
+      "sl": 818.791927,
+      "generated_at": 1798528232.0135953
+    },
+    {
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "direction": "long",
+      "entry": 0.003483,
+      "tp": 0.003537,
+      "sl": 0.003447,
+      "generated_at": 1798528232.0136027
+    },
+    {
+      "id": "algorand",
+      "symbol": "ALGO",
+      "name": "Algorand",
+      "direction": "long",
+      "entry": 0.108928,
+      "tp": 0.110076,
+      "sl": 0.108162,
+      "generated_at": 1798528232.0136113
+    },
+    {
+      "id": "uniswap",
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "direction": "long",
+      "entry": 4.701445,
+      "tp": 4.774497,
+      "sl": 4.652744,
+      "generated_at": 1798528232.0136154
+    },
     {
       "id": "venice-token",
       "symbol": "VVV",
       "name": "Venice Token",
       "direction": "long",
-      "entry": 35.900548,
-      "tp": 36.694707,
-      "sl": 35.371109,
-      "generated_at": 1798497482.6803055
-    },
-    {
-      "id": "okb",
-      "symbol": "OKB",
-      "name": "OKB",
-      "direction": "long",
-      "entry": 86.541491,
-      "tp": 87.097237,
-      "sl": 86.170994,
-      "generated_at": 1798497482.6803126
-    },
-    {
-      "id": "bitcoin",
-      "symbol": "BTC",
-      "name": "Bitcoin",
-      "direction": "long",
-      "entry": 48656.821281,
-      "tp": 48806.128502,
-      "sl": 48557.283135,
-      "generated_at": 1798497482.6803212
-    },
-    {
-      "id": "ethereum",
-      "symbol": "ETH",
-      "name": "Ethereum",
-      "direction": "long",
-      "entry": 1558.184797,
-      "tp": 1564.90709,
-      "sl": 1553.703269,
-      "generated_at": 1798497482.6803262
-    },
-    {
-      "id": "near",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
-      "direction": "long",
-      "entry": 2.139813,
-      "tp": 2.154748,
-      "sl": 2.129856,
-      "generated_at": 1798497482.68033
+      "entry": 38.165737,
+      "tp": 38.963879,
+      "sl": 37.633642,
+      "generated_at": 1798528232.0136194
     }
   ]
 }
