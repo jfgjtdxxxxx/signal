@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798587834.1080866,
+  "generated_at": 1798611225.9493778,
   "signals": [
     {
-      "id": "near",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
       "direction": "long",
-      "entry": 2.285345,
-      "tp": 2.301369,
-      "sl": 2.274662,
-      "generated_at": 1798587834.1078324
+      "entry": 60.098327,
+      "tp": 60.430142,
+      "sl": 59.877116,
+      "generated_at": 1798611225.949023
     },
     {
       "id": "zcash",
       "symbol": "ZEC",
       "name": "Zcash",
       "direction": "long",
-      "entry": 864.604936,
-      "tp": 875.933556,
-      "sl": 857.052523,
-      "generated_at": 1798587834.1078393
+      "entry": 931.695565,
+      "tp": 947.845731,
+      "sl": 920.928787,
+      "generated_at": 1798611225.9490292
     },
     {
-      "id": "algorand",
-      "symbol": "ALGO",
-      "name": "Algorand",
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
       "direction": "long",
-      "entry": 0.113126,
-      "tp": 0.11483,
-      "sl": 0.111989,
-      "generated_at": 1798587834.1078825
+      "entry": 399.880375,
+      "tp": 402.881927,
+      "sl": 397.879341,
+      "generated_at": 1798611225.949035
     },
     {
-      "id": "pepe",
-      "symbol": "PEPE",
-      "name": "Pepe",
+      "id": "uniswap",
+      "symbol": "UNI",
+      "name": "Uniswap",
       "direction": "long",
-      "entry": 4e-06,
-      "tp": 4e-06,
-      "sl": 4e-06,
-      "generated_at": 1798587834.1078875
+      "entry": 4.638289,
+      "tp": 4.684868,
+      "sl": 4.607237,
+      "generated_at": 1798611225.9490392
     },
     {
-      "id": "open-usd",
-      "symbol": "OUSD",
-      "name": "Open USD",
+      "id": "okb",
+      "symbol": "OKB",
+      "name": "OKB",
       "direction": "long",
-      "entry": 0.999491,
-      "tp": 0.999665,
-      "sl": 0.999375,
-      "generated_at": 1798587834.1078908
+      "entry": 87.680289,
+      "tp": 88.1328,
+      "sl": 87.378615,
+      "generated_at": 1798611225.9490418
     }
   ]
 }
