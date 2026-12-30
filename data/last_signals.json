@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798611225.9493778,
+  "generated_at": 1798640525.4296463,
   "signals": [
+    {
+      "id": "worldcoin-wld",
+      "symbol": "WLD",
+      "name": "Worldcoin",
+      "direction": "long",
+      "entry": 0.253089,
+      "tp": 0.256714,
+      "sl": 0.250672,
+      "generated_at": 1798640525.4292593
+    },
+    {
+      "id": "pearl-2",
+      "symbol": "PEARL",
+      "name": "Pearl",
+      "direction": "long",
+      "entry": 1.413173,
+      "tp": 1.430621,
+      "sl": 1.401541,
+      "generated_at": 1798640525.4292657
+    },
+    {
+      "id": "starknet",
+      "symbol": "STRK",
+      "name": "Starknet",
+      "direction": "long",
+      "entry": 0.070876,
+      "tp": 0.073134,
+      "sl": 0.06937,
+      "generated_at": 1798640525.4292727
+    },
+    {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "direction": "long",
+      "entry": 1578.589655,
+      "tp": 1586.913044,
+      "sl": 1573.04073,
+      "generated_at": 1798640525.429277
+    },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
       "direction": "long",
-      "entry": 60.098327,
-      "tp": 60.430142,
-      "sl": 59.877116,
-      "generated_at": 1798611225.949023
-    },
-    {
-      "id": "zcash",
-      "symbol": "ZEC",
-      "name": "Zcash",
-      "direction": "long",
-      "entry": 931.695565,
-      "tp": 947.845731,
-      "sl": 920.928787,
-      "generated_at": 1798611225.9490292
-    },
-    {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
-      "direction": "long",
-      "entry": 399.880375,
-      "tp": 402.881927,
-      "sl": 397.879341,
-      "generated_at": 1798611225.949035
-    },
-    {
-      "id": "uniswap",
-      "symbol": "UNI",
-      "name": "Uniswap",
-      "direction": "long",
-      "entry": 4.638289,
-      "tp": 4.684868,
-      "sl": 4.607237,
-      "generated_at": 1798611225.9490392
-    },
-    {
-      "id": "okb",
-      "symbol": "OKB",
-      "name": "OKB",
-      "direction": "long",
-      "entry": 87.680289,
-      "tp": 88.1328,
-      "sl": 87.378615,
-      "generated_at": 1798611225.9490418
+      "entry": 60.335305,
+      "tp": 60.708368,
+      "sl": 60.086597,
+      "generated_at": 1798640525.4292805
     }
   ]
 }
