@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798727709.5616302,
+  "generated_at": 1798753167.275725,
   "signals": [
-    {
-      "id": "pump-fun",
-      "symbol": "PUMP",
-      "name": "Pump.fun",
-      "direction": "long",
-      "entry": 0.003697,
-      "tp": 0.003767,
-      "sl": 0.003651,
-      "generated_at": 1798727709.5611582
-    },
-    {
-      "id": "zcash",
-      "symbol": "ZEC",
-      "name": "Zcash",
-      "direction": "long",
-      "entry": 1066.022807,
-      "tp": 1080.419238,
-      "sl": 1056.425187,
-      "generated_at": 1798727709.5611668
-    },
-    {
-      "id": "quant-network",
-      "symbol": "QNT",
-      "name": "Quant",
-      "direction": "long",
-      "entry": 117.186687,
-      "tp": 118.372302,
-      "sl": 116.396276,
-      "generated_at": 1798727709.561174
-    },
     {
       "id": "tron",
       "symbol": "TRX",
       "name": "TRON",
       "direction": "long",
-      "entry": 0.286585,
-      "tp": 0.287011,
-      "sl": 0.286301,
-      "generated_at": 1798727709.5611787
+      "entry": 0.286276,
+      "tp": 0.286656,
+      "sl": 0.286023,
+      "generated_at": 1798753167.2751548
+    },
+    {
+      "id": "tether-gold",
+      "symbol": "XAUT",
+      "name": "Tether Gold",
+      "direction": "long",
+      "entry": 3560.244339,
+      "tp": 3569.905962,
+      "sl": 3553.803257,
+      "generated_at": 1798753167.2751637
+    },
+    {
+      "id": "pax-gold",
+      "symbol": "PAXG",
+      "name": "PAX Gold",
+      "direction": "long",
+      "entry": 3553.928492,
+      "tp": 3563.2897,
+      "sl": 3547.687687,
+      "generated_at": 1798753167.2751722
     },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
       "direction": "long",
-      "entry": 71.180413,
-      "tp": 71.94432,
-      "sl": 70.671142,
-      "generated_at": 1798727709.5611823
+      "entry": 71.006249,
+      "tp": 71.662346,
+      "sl": 70.568851,
+      "generated_at": 1798753167.2751768
+    },
+    {
+      "id": "bittensor",
+      "symbol": "TAO",
+      "name": "Bittensor",
+      "direction": "long",
+      "entry": 156.016353,
+      "tp": 157.323635,
+      "sl": 155.144832,
+      "generated_at": 1798753167.2751813
     }
   ]
 }
