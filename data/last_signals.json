@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798675897.4963117,
+  "generated_at": 1798699128.9389338,
   "signals": [
     {
-      "id": "worldcoin-wld",
-      "symbol": "WLD",
-      "name": "Worldcoin",
+      "id": "uniswap",
+      "symbol": "UNI",
+      "name": "Uniswap",
       "direction": "long",
-      "entry": 0.258878,
-      "tp": 0.262506,
-      "sl": 0.256459,
-      "generated_at": 1798675897.4958885
+      "entry": 4.985886,
+      "tp": 5.04421,
+      "sl": 4.947004,
+      "generated_at": 1798699128.938705
     },
     {
-      "id": "ethereum",
-      "symbol": "ETH",
-      "name": "Ethereum",
+      "id": "ethena",
+      "symbol": "ENA",
+      "name": "Ethena",
       "direction": "long",
-      "entry": 1590.647028,
-      "tp": 1599.560225,
-      "sl": 1584.704896,
-      "generated_at": 1798675897.4958959
+      "entry": 0.128229,
+      "tp": 0.130116,
+      "sl": 0.126971,
+      "generated_at": 1798699128.9387114
     },
     {
-      "id": "tron",
-      "symbol": "TRX",
-      "name": "TRON",
+      "id": "aave",
+      "symbol": "AAVE",
+      "name": "Aave",
       "direction": "long",
-      "entry": 0.286509,
-      "tp": 0.286842,
-      "sl": 0.286287,
-      "generated_at": 1798675897.495903
+      "entry": 98.132655,
+      "tp": 99.244447,
+      "sl": 97.39146,
+      "generated_at": 1798699128.9387178
     },
     {
-      "id": "leo-token",
-      "symbol": "LEO",
-      "name": "LEO Token",
+      "id": "morpho",
+      "symbol": "MORPHO",
+      "name": "Morpho",
       "direction": "long",
-      "entry": 8.987803,
-      "tp": 9.000607,
-      "sl": 8.979267,
-      "generated_at": 1798675897.495907
+      "entry": 1.569135,
+      "tp": 1.590848,
+      "sl": 1.554659,
+      "generated_at": 1798699128.9387221
     },
     {
-      "id": "whitebit",
-      "symbol": "WBT",
-      "name": "WhiteBIT Coin",
+      "id": "magma-finance",
+      "symbol": "MAGMA",
+      "name": "Magma Finance",
       "direction": "long",
-      "entry": 50.768407,
-      "tp": 51.108816,
-      "sl": 50.541467,
-      "generated_at": 1798675897.495911
+      "entry": 4.8861,
+      "tp": 5.568909,
+      "sl": 4.430895,
+      "generated_at": 1798699128.9387255
     }
   ]
 }
