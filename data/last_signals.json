@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798699128.9389338,
+  "generated_at": 1798727709.5616302,
   "signals": [
     {
-      "id": "uniswap",
-      "symbol": "UNI",
-      "name": "Uniswap",
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
       "direction": "long",
-      "entry": 4.985886,
-      "tp": 5.04421,
-      "sl": 4.947004,
-      "generated_at": 1798699128.938705
+      "entry": 0.003697,
+      "tp": 0.003767,
+      "sl": 0.003651,
+      "generated_at": 1798727709.5611582
     },
     {
-      "id": "ethena",
-      "symbol": "ENA",
-      "name": "Ethena",
+      "id": "zcash",
+      "symbol": "ZEC",
+      "name": "Zcash",
       "direction": "long",
-      "entry": 0.128229,
-      "tp": 0.130116,
-      "sl": 0.126971,
-      "generated_at": 1798699128.9387114
+      "entry": 1066.022807,
+      "tp": 1080.419238,
+      "sl": 1056.425187,
+      "generated_at": 1798727709.5611668
     },
     {
-      "id": "aave",
-      "symbol": "AAVE",
-      "name": "Aave",
+      "id": "quant-network",
+      "symbol": "QNT",
+      "name": "Quant",
       "direction": "long",
-      "entry": 98.132655,
-      "tp": 99.244447,
-      "sl": 97.39146,
-      "generated_at": 1798699128.9387178
+      "entry": 117.186687,
+      "tp": 118.372302,
+      "sl": 116.396276,
+      "generated_at": 1798727709.561174
     },
     {
-      "id": "morpho",
-      "symbol": "MORPHO",
-      "name": "Morpho",
+      "id": "tron",
+      "symbol": "TRX",
+      "name": "TRON",
       "direction": "long",
-      "entry": 1.569135,
-      "tp": 1.590848,
-      "sl": 1.554659,
-      "generated_at": 1798699128.9387221
+      "entry": 0.286585,
+      "tp": 0.287011,
+      "sl": 0.286301,
+      "generated_at": 1798727709.5611787
     },
     {
-      "id": "magma-finance",
-      "symbol": "MAGMA",
-      "name": "Magma Finance",
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
       "direction": "long",
-      "entry": 4.8861,
-      "tp": 5.568909,
-      "sl": 4.430895,
-      "generated_at": 1798699128.9387255
+      "entry": 71.180413,
+      "tp": 71.94432,
+      "sl": 70.671142,
+      "generated_at": 1798727709.5611823
     }
   ]
 }
