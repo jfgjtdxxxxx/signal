@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798640525.4296463,
+  "generated_at": 1798675897.4963117,
   "signals": [
     {
       "id": "worldcoin-wld",
       "symbol": "WLD",
       "name": "Worldcoin",
       "direction": "long",
-      "entry": 0.253089,
-      "tp": 0.256714,
-      "sl": 0.250672,
-      "generated_at": 1798640525.4292593
-    },
-    {
-      "id": "pearl-2",
-      "symbol": "PEARL",
-      "name": "Pearl",
-      "direction": "long",
-      "entry": 1.413173,
-      "tp": 1.430621,
-      "sl": 1.401541,
-      "generated_at": 1798640525.4292657
-    },
-    {
-      "id": "starknet",
-      "symbol": "STRK",
-      "name": "Starknet",
-      "direction": "long",
-      "entry": 0.070876,
-      "tp": 0.073134,
-      "sl": 0.06937,
-      "generated_at": 1798640525.4292727
+      "entry": 0.258878,
+      "tp": 0.262506,
+      "sl": 0.256459,
+      "generated_at": 1798675897.4958885
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "direction": "long",
-      "entry": 1578.589655,
-      "tp": 1586.913044,
-      "sl": 1573.04073,
-      "generated_at": 1798640525.429277
+      "entry": 1590.647028,
+      "tp": 1599.560225,
+      "sl": 1584.704896,
+      "generated_at": 1798675897.4958959
     },
     {
-      "id": "solana",
-      "symbol": "SOL",
-      "name": "Solana",
+      "id": "tron",
+      "symbol": "TRX",
+      "name": "TRON",
       "direction": "long",
-      "entry": 60.335305,
-      "tp": 60.708368,
-      "sl": 60.086597,
-      "generated_at": 1798640525.4292805
+      "entry": 0.286509,
+      "tp": 0.286842,
+      "sl": 0.286287,
+      "generated_at": 1798675897.495903
+    },
+    {
+      "id": "leo-token",
+      "symbol": "LEO",
+      "name": "LEO Token",
+      "direction": "long",
+      "entry": 8.987803,
+      "tp": 9.000607,
+      "sl": 8.979267,
+      "generated_at": 1798675897.495907
+    },
+    {
+      "id": "whitebit",
+      "symbol": "WBT",
+      "name": "WhiteBIT Coin",
+      "direction": "long",
+      "entry": 50.768407,
+      "tp": 51.108816,
+      "sl": 50.541467,
+      "generated_at": 1798675897.495911
     }
   ]
 }
