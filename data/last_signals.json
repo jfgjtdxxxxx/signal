@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798825019.71574,
+  "generated_at": 1798847347.411684,
   "signals": [
-    {
-      "id": "near",
-      "symbol": "NEAR",
-      "name": "NEAR Protocol",
-      "direction": "long",
-      "entry": 2.72011,
-      "tp": 2.759728,
-      "sl": 2.693698,
-      "generated_at": 1798825019.7149193
-    },
-    {
-      "id": "pump-fun",
-      "symbol": "PUMP",
-      "name": "Pump.fun",
-      "direction": "long",
-      "entry": 0.003895,
-      "tp": 0.003956,
-      "sl": 0.003855,
-      "generated_at": 1798825019.714926
-    },
-    {
-      "id": "zcash",
-      "symbol": "ZEC",
-      "name": "Zcash",
-      "direction": "long",
-      "entry": 1043.792823,
-      "tp": 1052.445783,
-      "sl": 1038.024183,
-      "generated_at": 1798825019.714933
-    },
     {
       "id": "quant-network",
       "symbol": "QNT",
       "name": "Quant",
       "direction": "long",
-      "entry": 120.849478,
-      "tp": 122.027876,
-      "sl": 120.06388,
-      "generated_at": 1798825019.714937
+      "entry": 119.545721,
+      "tp": 122.674545,
+      "sl": 117.459838,
+      "generated_at": 1798847347.411295
     },
     {
-      "id": "tron",
-      "symbol": "TRX",
-      "name": "TRON",
+      "id": "open-usd",
+      "symbol": "OUSD",
+      "name": "Open USD",
       "direction": "long",
-      "entry": 0.28677,
-      "tp": 0.287293,
-      "sl": 0.286422,
-      "generated_at": 1798825019.7149403
+      "entry": 0.99948,
+      "tp": 0.999624,
+      "sl": 0.999385,
+      "generated_at": 1798847347.4113016
+    },
+    {
+      "id": "usdgo",
+      "symbol": "USDGO",
+      "name": "USDGO",
+      "direction": "long",
+      "entry": 1.000248,
+      "tp": 1.000308,
+      "sl": 1.000208,
+      "generated_at": 1798847347.4113085
+    },
+    {
+      "id": "sofiusd",
+      "symbol": "SOFID",
+      "name": "SoFiUSD",
+      "direction": "long",
+      "entry": 0.999529,
+      "tp": 0.999718,
+      "sl": 0.999403,
+      "generated_at": 1798847347.4113128
+    },
+    {
+      "id": "magma-finance",
+      "symbol": "MAGMA",
+      "name": "Magma Finance",
+      "direction": "long",
+      "entry": 3.65519,
+      "tp": 3.819642,
+      "sl": 3.545555,
+      "generated_at": 1798847347.411317
     }
   ]
 }
