@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798785687.8758311,
+  "generated_at": 1798825019.71574,
   "signals": [
     {
-      "id": "monero",
-      "symbol": "XMR",
-      "name": "Monero",
+      "id": "near",
+      "symbol": "NEAR",
+      "name": "NEAR Protocol",
       "direction": "long",
-      "entry": 399.886269,
-      "tp": 401.652204,
-      "sl": 398.708978,
-      "generated_at": 1798785687.875468
+      "entry": 2.72011,
+      "tp": 2.759728,
+      "sl": 2.693698,
+      "generated_at": 1798825019.7149193
     },
     {
-      "id": "canton-network",
-      "symbol": "CC",
-      "name": "Canton",
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
       "direction": "long",
-      "entry": 0.103982,
-      "tp": 0.106354,
-      "sl": 0.1024,
-      "generated_at": 1798785687.8754752
+      "entry": 0.003895,
+      "tp": 0.003956,
+      "sl": 0.003855,
+      "generated_at": 1798825019.714926
     },
     {
-      "id": "societe-generale-forge-eurcv",
-      "symbol": "EURCV",
-      "name": "EUR CoinVertible",
+      "id": "zcash",
+      "symbol": "ZEC",
+      "name": "Zcash",
       "direction": "long",
-      "entry": 1.052248,
-      "tp": 1.052637,
-      "sl": 1.051989,
-      "generated_at": 1798785687.8754818
+      "entry": 1043.792823,
+      "tp": 1052.445783,
+      "sl": 1038.024183,
+      "generated_at": 1798825019.714933
     },
     {
-      "id": "spiko-amundi-overnight-swap-fund-eur",
-      "symbol": "EURSAFO",
-      "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+      "id": "quant-network",
+      "symbol": "QNT",
+      "name": "Quant",
       "direction": "long",
-      "entry": 1.076933,
-      "tp": 1.077049,
-      "sl": 1.076856,
-      "generated_at": 1798785687.875486
+      "entry": 120.849478,
+      "tp": 122.027876,
+      "sl": 120.06388,
+      "generated_at": 1798825019.714937
     },
     {
-      "id": "ondo-us-dollar-yield",
-      "symbol": "USDY",
-      "name": "Ondo US Dollar Yield",
+      "id": "tron",
+      "symbol": "TRX",
+      "name": "TRON",
       "direction": "long",
-      "entry": 1.158683,
-      "tp": 1.159359,
-      "sl": 1.158232,
-      "generated_at": 1798785687.8754892
+      "entry": 0.28677,
+      "tp": 0.287293,
+      "sl": 0.286422,
+      "generated_at": 1798825019.7149403
     }
   ]
 }
