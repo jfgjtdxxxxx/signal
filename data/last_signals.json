@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798753167.275725,
+  "generated_at": 1798785687.8758311,
   "signals": [
     {
-      "id": "tron",
-      "symbol": "TRX",
-      "name": "TRON",
+      "id": "monero",
+      "symbol": "XMR",
+      "name": "Monero",
       "direction": "long",
-      "entry": 0.286276,
-      "tp": 0.286656,
-      "sl": 0.286023,
-      "generated_at": 1798753167.2751548
+      "entry": 399.886269,
+      "tp": 401.652204,
+      "sl": 398.708978,
+      "generated_at": 1798785687.875468
     },
     {
-      "id": "tether-gold",
-      "symbol": "XAUT",
-      "name": "Tether Gold",
+      "id": "canton-network",
+      "symbol": "CC",
+      "name": "Canton",
       "direction": "long",
-      "entry": 3560.244339,
-      "tp": 3569.905962,
-      "sl": 3553.803257,
-      "generated_at": 1798753167.2751637
+      "entry": 0.103982,
+      "tp": 0.106354,
+      "sl": 0.1024,
+      "generated_at": 1798785687.8754752
     },
     {
-      "id": "pax-gold",
-      "symbol": "PAXG",
-      "name": "PAX Gold",
+      "id": "societe-generale-forge-eurcv",
+      "symbol": "EURCV",
+      "name": "EUR CoinVertible",
       "direction": "long",
-      "entry": 3553.928492,
-      "tp": 3563.2897,
-      "sl": 3547.687687,
-      "generated_at": 1798753167.2751722
+      "entry": 1.052248,
+      "tp": 1.052637,
+      "sl": 1.051989,
+      "generated_at": 1798785687.8754818
     },
     {
-      "id": "hyperliquid",
-      "symbol": "HYPE",
-      "name": "Hyperliquid",
+      "id": "spiko-amundi-overnight-swap-fund-eur",
+      "symbol": "EURSAFO",
+      "name": "Spiko Amundi Overnight Swap Fund (EUR)",
       "direction": "long",
-      "entry": 71.006249,
-      "tp": 71.662346,
-      "sl": 70.568851,
-      "generated_at": 1798753167.2751768
+      "entry": 1.076933,
+      "tp": 1.077049,
+      "sl": 1.076856,
+      "generated_at": 1798785687.875486
     },
     {
-      "id": "bittensor",
-      "symbol": "TAO",
-      "name": "Bittensor",
+      "id": "ondo-us-dollar-yield",
+      "symbol": "USDY",
+      "name": "Ondo US Dollar Yield",
       "direction": "long",
-      "entry": 156.016353,
-      "tp": 157.323635,
-      "sl": 155.144832,
-      "generated_at": 1798753167.2751813
+      "entry": 1.158683,
+      "tp": 1.159359,
+      "sl": 1.158232,
+      "generated_at": 1798785687.8754892
     }
   ]
 }
