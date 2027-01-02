@@ -1,55 +1,55 @@
 {
-  "generated_at": 1798870006.3555195,
+  "generated_at": 1798897631.2706008,
   "signals": [
-    {
-      "id": "open-usd",
-      "symbol": "OUSD",
-      "name": "Open USD",
-      "direction": "long",
-      "entry": 0.999399,
-      "tp": 0.999525,
-      "sl": 0.999315,
-      "generated_at": 1798870006.3551397
-    },
-    {
-      "id": "sofiusd",
-      "symbol": "SOFID",
-      "name": "SoFiUSD",
-      "direction": "long",
-      "entry": 1.000116,
-      "tp": 1.000368,
-      "sl": 0.999948,
-      "generated_at": 1798870006.3551466
-    },
-    {
-      "id": "usual-usd",
-      "symbol": "USD0",
-      "name": "Usual USD",
-      "direction": "long",
-      "entry": 0.998762,
-      "tp": 0.998863,
-      "sl": 0.998694,
-      "generated_at": 1798870006.3551533
-    },
-    {
-      "id": "united-stables",
-      "symbol": "U",
-      "name": "United Stables",
-      "direction": "long",
-      "entry": 0.999675,
-      "tp": 0.99979,
-      "sl": 0.999598,
-      "generated_at": 1798870006.355157
-    },
     {
       "id": "pieverse",
       "symbol": "PIEVERSE",
       "name": "Pieverse",
       "direction": "long",
-      "entry": 4.309236,
-      "tp": 4.391146,
-      "sl": 4.25463,
-      "generated_at": 1798870006.35516
+      "entry": 4.44081,
+      "tp": 4.491763,
+      "sl": 4.40684,
+      "generated_at": 1798897631.270228
+    },
+    {
+      "id": "magma-finance",
+      "symbol": "MAGMA",
+      "name": "Magma Finance",
+      "direction": "long",
+      "entry": 3.580924,
+      "tp": 3.675718,
+      "sl": 3.517728,
+      "generated_at": 1798897631.2702374
+    },
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "direction": "short",
+      "entry": 57.518098,
+      "tp": 57.089148,
+      "sl": 57.804065,
+      "generated_at": 1798897631.2702458
+    },
+    {
+      "id": "avalanche-2",
+      "symbol": "AVAX",
+      "name": "Avalanche",
+      "direction": "short",
+      "entry": 5.274417,
+      "tp": 5.242563,
+      "sl": 5.295653,
+      "generated_at": 1798897631.2702513
+    },
+    {
+      "id": "polkadot",
+      "symbol": "DOT",
+      "name": "Polkadot",
+      "direction": "short",
+      "entry": 0.496219,
+      "tp": 0.49233,
+      "sl": 0.498812,
+      "generated_at": 1798897631.270256
     }
   ]
 }
